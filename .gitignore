@@ -1,0 +1,11 @@
+/status.txt
+/*.exe
+/*.dll
+/*.zip
+/bin/
+/obj/
+/.vs/
+*.user
+*.pdb
+Thumbs.db
+.DS_Store

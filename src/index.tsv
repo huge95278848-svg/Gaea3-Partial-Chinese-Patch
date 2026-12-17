@@ -1,0 +1,177 @@
+Import	导入	im	基础	/3gaea3/5-nodes/1-primitive/1-assets/01-import.html
+TileInput	分块输入	til	基础	/3gaea3/5-nodes/1-primitive/1-assets/02-tile_input.html
+Constant	常量	k	基础	/3gaea3/5-nodes/1-primitive/2-basic/01-constant.html
+Cracks	裂缝	ck	基础	/3gaea3/5-nodes/1-primitive/2-basic/02-cracks.html
+Draw	绘制	dr	基础	/3gaea3/5-nodes/1-primitive/2-basic/03-draw.html
+Gabor	伽柏噪声	g	基础	/3gaea3/5-nodes/1-primitive/2-basic/04-gabor.html
+LineNoise	线状噪声	ln	基础	/3gaea3/5-nodes/1-primitive/2-basic/05-line_noise.html
+Noise	噪声	kn	基础	/3gaea3/5-nodes/1-primitive/2-basic/06-noise.html
+Pattern	图案		基础	/3gaea3/5-nodes/1-primitive/2-basic/07-pattern.html
+Perlin	柏林噪声	p	基础	/3gaea3/5-nodes/1-primitive/2-basic/08-perlin.html
+Shape	形状	s	基础	/3gaea3/5-nodes/1-primitive/2-basic/09-shape.html
+Vector	矢量	ve	基础	/3gaea3/5-nodes/1-primitive/2-basic/10-vector.html
+Voronoi	泰森多边形	v	基础	/3gaea3/5-nodes/1-primitive/2-basic/11-voronoi.html
+Cellular	细胞噪声	ll	基础	/3gaea3/5-nodes/1-primitive/3-extended/01-cellular.html
+Cellular3D	三维细胞	c3d	基础	/3gaea3/5-nodes/1-primitive/3-extended/02-cellular3_d.html
+DotNoise	点状噪声	dot	基础	/3gaea3/5-nodes/1-primitive/3-extended/03-dot_noise.html
+DriftNoise	漂移噪声	drf	基础	/3gaea3/5-nodes/1-primitive/3-extended/04-drift_noise.html
+MultiFractal	多重分形	mf	基础	/3gaea3/5-nodes/1-primitive/3-extended/05-multi_fractal.html
+WaveShine	波光	ws	基础	/3gaea3/5-nodes/1-primitive/3-extended/06-wave_shine.html
+Gradient	渐变	lg	基础	/3gaea3/5-nodes/1-primitive/4-gradient/01-gradient.html
+Parametric	参数化	gx	基础	/3gaea3/5-nodes/1-primitive/4-gradient/02-parametric.html
+Canyon	峡谷	ny	地形	/3gaea3/5-nodes/2-terrain/1-landscape/01-canyon.html
+CraterField	陨石坑群	cf	地形	/3gaea3/5-nodes/2-terrain/1-landscape/02-crater_field.html
+MountainRange	山脉	mr	地形	/3gaea3/5-nodes/2-terrain/1-landscape/03-mountain_range.html
+Plates	板块	pl	地形	/3gaea3/5-nodes/2-terrain/1-landscape/04-plates.html
+Ridge	山脊	ri	地形	/3gaea3/5-nodes/2-terrain/1-landscape/05-ridge.html
+Rugged	崎岖山地	gg	地形	/3gaea3/5-nodes/2-terrain/1-landscape/06-rugged.html
+Slump	滑塌	um	地形	/3gaea3/5-nodes/2-terrain/1-landscape/07-slump.html
+Uplift	隆起		地形	/3gaea3/5-nodes/2-terrain/1-landscape/08-uplift.html
+Crater	陨石坑	cra	地形	/3gaea3/5-nodes/2-terrain/2-primitive/01-crater.html
+Island	岛屿	is	地形	/3gaea3/5-nodes/2-terrain/2-primitive/02-island.html
+Mountain	山峰	m	地形	/3gaea3/5-nodes/2-terrain/2-primitive/03-mountain.html
+MountainSide	山坡	ms	地形	/3gaea3/5-nodes/2-terrain/2-primitive/04-mountain_side.html
+Volcano	火山	vo	地形	/3gaea3/5-nodes/2-terrain/2-primitive/05-volcano.html
+Adjust	调整	fx	修改	/3gaea3/5-nodes/3-modify/1-adjust/01-adjust.html
+Denoise	降噪	dn	修改	/3gaea3/5-nodes/3-modify/1-adjust/02-denoise.html
+Extend	扩展	xt	修改	/3gaea3/5-nodes/3-modify/1-adjust/03-extend.html
+Flip	翻转	fp	修改	/3gaea3/5-nodes/3-modify/1-adjust/04-flip.html
+Match	匹配		修改	/3gaea3/5-nodes/3-modify/1-adjust/05-match.html
+Sharpen	锐化	sx	修改	/3gaea3/5-nodes/3-modify/1-adjust/06-sharpen.html
+Threshold	阈值	th	修改	/3gaea3/5-nodes/3-modify/1-adjust/07-threshold.html
+Blur	模糊	b	修改	/3gaea3/5-nodes/3-modify/2-blur/01-blur.html
+Median	中值	md	修改	/3gaea3/5-nodes/3-modify/2-blur/02-median.html
+SlopeBlur	坡度模糊	sb	修改	/3gaea3/5-nodes/3-modify/2-blur/03-slope_blur.html
+VariableBlur	可变模糊	vb	修改	/3gaea3/5-nodes/3-modify/2-blur/04-variable_blur.html
+Road	道路	rd	修改	/3gaea3/5-nodes/3-modify/3-draw/01-road.html
+Origami	折纸	or	修改	/3gaea3/5-nodes/3-modify/4-effect/01-origami.html
+Pixelate	像素化	px	修改	/3gaea3/5-nodes/3-modify/4-effect/02-pixelate.html
+Swirl	旋涡	swi	修改	/3gaea3/5-nodes/3-modify/4-effect/03-swirl.html
+Curve	曲线	cu	修改	/3gaea3/5-nodes/3-modify/5-profile/01-curve.html
+Deflate	压低起伏	df	修改	/3gaea3/5-nodes/3-modify/5-profile/02-deflate.html
+Filter	滤镜	fi	修改	/3gaea3/5-nodes/3-modify/5-profile/03-filter.html
+FloodFill	漫水填充	ff	修改	/3gaea3/5-nodes/3-modify/5-profile/04-flood_fill.html
+Fold	褶皱	fo	修改	/3gaea3/5-nodes/3-modify/5-profile/05-fold.html
+GraphicEQ	图形均衡器	gq	修改	/3gaea3/5-nodes/3-modify/5-profile/06-graphic_eq.html
+Recurve	曲线重塑	rc	修改	/3gaea3/5-nodes/3-modify/5-profile/07-recurve.html
+Shaper	塑形	sp	修改	/3gaea3/5-nodes/3-modify/5-profile/08-shaper.html
+SoftClip	柔和裁切	sc	修改	/3gaea3/5-nodes/3-modify/5-profile/09-soft_clip.html
+ThermalShaper	热力塑形	ts	修改	/3gaea3/5-nodes/3-modify/5-profile/10-thermal_shaper.html
+Meshify	网格化	msf	修改	/3gaea3/5-nodes/3-modify/6-shape/01-meshify.html
+Cliffs	悬崖	clf	修改	/3gaea3/5-nodes/3-modify/7-surface/01-cliffs.html
+Rockfield	岩石场	rkf	修改	/3gaea3/5-nodes/3-modify/7-surface/02-rockfield.html
+Aperture	孔径	ap	修改	/3gaea3/5-nodes/3-modify/8-transform/01-aperture.html
+Distance	距离	rt	修改	/3gaea3/5-nodes/3-modify/8-transform/02-distance.html
+Transform	变换	tf	修改	/3gaea3/5-nodes/3-modify/8-transform/03-transform.html
+Transform3D	三维变换	t3d	修改	/3gaea3/5-nodes/3-modify/8-transform/04-transform3_d.html
+BlobRemover	孤块清理	blo	修改	/3gaea3/5-nodes/3-modify/9-utilities/01-blob_remover.html
+Heal	修复	hl	修改	/3gaea3/5-nodes/3-modify/9-utilities/02-heal.html
+DirectionalWarp	定向扭曲	dw	修改	/3gaea3/5-nodes/3-modify/10-warp/01-directional_warp.html
+SlopeWarp	坡度扭曲	sw	修改	/3gaea3/5-nodes/3-modify/10-warp/02-slope_warp.html
+TriplanarDisplacement	三平面置换	td	修改	/3gaea3/5-nodes/3-modify/10-warp/03-triplanar_displacement.html
+Warp	扭曲	w	修改	/3gaea3/5-nodes/3-modify/10-warp/04-warp.html
+Contours	等高线	cn	表面	/3gaea3/5-nodes/4-surface/1-cartography/01-contours.html
+Grid	网格	gr	表面	/3gaea3/5-nodes/4-surface/1-cartography/02-grid.html
+Craggy	崎岖岩面	cg	表面	/3gaea3/5-nodes/4-surface/2-rocky/01-craggy.html
+Fracture	断裂	fr	表面	/3gaea3/5-nodes/4-surface/2-rocky/02-fracture.html
+Outcrops	露岩	oc	表面	/3gaea3/5-nodes/4-surface/2-rocky/03-outcrops.html
+RockNoise	岩石噪声	rn	表面	/3gaea3/5-nodes/4-surface/2-rocky/04-rock_noise.html
+Rockscape	岩石地貌	rs	表面	/3gaea3/5-nodes/4-surface/2-rocky/05-rockscape.html
+Bomber	随机铺贴		表面	/3gaea3/5-nodes/4-surface/3-scatter/01-bomber.html
+Pockmarks	凹坑	pck	表面	/3gaea3/5-nodes/4-surface/3-scatter/02-pockmarks.html
+Stones	石块	on	表面	/3gaea3/5-nodes/4-surface/3-scatter/03-stones.html
+Bulbous	隆块	bu	表面	/3gaea3/5-nodes/4-surface/4-structure/01-bulbous.html
+Shatter	破碎	tt	表面	/3gaea3/5-nodes/4-surface/4-structure/02-shatter.html
+Shear	切变	sh	表面	/3gaea3/5-nodes/4-surface/4-structure/03-shear.html
+Distress	磨损	dst	表面	/3gaea3/5-nodes/4-surface/5-superficial/01-distress.html
+GroundTexture	地表纹理	gt	表面	/3gaea3/5-nodes/4-surface/5-superficial/02-ground_texture.html
+Roughen	粗糙化	rog	表面	/3gaea3/5-nodes/4-surface/5-superficial/03-roughen.html
+Sand	沙地	sd	表面	/3gaea3/5-nodes/4-surface/5-superficial/04-sand.html
+FractalTerraces	分形台地	ft	表面	/3gaea3/5-nodes/4-surface/6-terrace/01-fractal_terraces.html
+Sandstone	砂岩	ss	表面	/3gaea3/5-nodes/4-surface/6-terrace/02-sandstone.html
+Steps	阶梯	ste	表面	/3gaea3/5-nodes/4-surface/6-terrace/03-steps.html
+Stratify	岩层化	ct	表面	/3gaea3/5-nodes/4-surface/6-terrace/04-stratify.html
+Terraces	台地	st	表面	/3gaea3/5-nodes/4-surface/6-terrace/05-terraces.html
+Crumble	崩解	cr	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/01-crumble.html
+Dunes	沙丘	dns	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/02-dunes.html
+Erosion	水力侵蚀	ce	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/03-erosion.html
+Erosion2	水力侵蚀 2	e2	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/04-erosion2.html
+Glaciation	冰蚀	glc	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/05-glaciation.html
+Hillify	丘陵化	hi	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/06-hillify.html
+HydroFix	水文修复	hf	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/07-hydro_fix.html
+Lichtenberg	利希滕贝格纹	lct	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/08-lichtenberg.html
+Sediments	沉积物	sed	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/09-sediments.html
+Thermal	热力风化	t	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/10-thermal.html
+Wizard	向导	wiz	模拟	/3gaea3/5-nodes/5-simulate/1-erosion/11-wizard.html
+Debris	碎屑	db	模拟	/3gaea3/5-nodes/5-simulate/2-scatter/01-debris.html
+Scree	碎石坡		模拟	/3gaea3/5-nodes/5-simulate/2-scatter/02-scree.html
+Dusting	薄层覆盖	ds	模拟	/3gaea3/5-nodes/5-simulate/3-snow/01-dusting.html
+Glacier	冰川	gl	模拟	/3gaea3/5-nodes/5-simulate/3-snow/02-glacier.html
+IceFloe	浮冰	if	模拟	/3gaea3/5-nodes/5-simulate/3-snow/03-ice_floe.html
+Snow	积雪	sn	模拟	/3gaea3/5-nodes/5-simulate/3-snow/04-snow.html
+Snowfield	雪原	sf	模拟	/3gaea3/5-nodes/5-simulate/3-snow/05-snowfield.html
+Trees	树木	tr	模拟	/3gaea3/5-nodes/5-simulate/4-vegetation/01-trees.html
+Lake	湖泊		模拟	/3gaea3/5-nodes/5-simulate/5-water/01-lake.html
+Rivers	河流	rv	模拟	/3gaea3/5-nodes/5-simulate/5-water/02-rivers.html
+Sea	海洋	sea	模拟	/3gaea3/5-nodes/5-simulate/5-water/03-sea.html
+SRivers	样条河流		模拟	/3gaea3/5-nodes/5-simulate/5-water/04-srivers.html
+Angle	角度	ang	衍生	/3gaea3/5-nodes/6-derive/1-aspect/01-angle.html
+ColorThreshold	颜色阈值	cth	衍生	/3gaea3/5-nodes/6-derive/1-aspect/02-color_threshold.html
+Curvature	曲率	cv	衍生	/3gaea3/5-nodes/6-derive/1-aspect/03-curvature.html
+Height	高度	h	衍生	/3gaea3/5-nodes/6-derive/1-aspect/04-height.html
+Normals	法线	nm	衍生	/3gaea3/5-nodes/6-derive/1-aspect/05-normals.html
+Peaks	群峰	pk	衍生	/3gaea3/5-nodes/6-derive/1-aspect/06-peaks.html
+Slope	坡度	sl	衍生	/3gaea3/5-nodes/6-derive/1-aspect/07-slope.html
+Flow	流向	fl	衍生	/3gaea3/5-nodes/6-derive/2-generative/01-flow.html
+Occlusion	遮蔽	ccl	衍生	/3gaea3/5-nodes/6-derive/2-generative/02-occlusion.html
+RockMap	岩石分布	km	衍生	/3gaea3/5-nodes/6-derive/2-generative/03-rock_map.html
+Minerals	矿物	mn	衍生	/3gaea3/5-nodes/6-derive/3-texture/01-minerals.html
+TextureBase	纹理基础	tb	衍生	/3gaea3/5-nodes/6-derive/3-texture/02-texture_base.html
+Texturizer	纹理生成	tz	衍生	/3gaea3/5-nodes/6-derive/3-texture/03-texturizer.html
+RGB	RGB 颜色		衍生	/3gaea3/5-nodes/6-derive/4-utilities/01-rgb.html
+Gamma	伽马	ga	上色	/3gaea3/5-nodes/7-colorize/1-adjust/01-gamma.html
+Colorize	上色	c1	上色	/3gaea3/5-nodes/7-colorize/2-color/01-colorize.html
+WaterColor	水体颜色	wc	上色	/3gaea3/5-nodes/7-colorize/2-color/02-water_color.html
+ColorErosion	色彩侵蚀	cx	上色	/3gaea3/5-nodes/7-colorize/3-erosion/01-color_erosion.html
+Weathering	风化	we	上色	/3gaea3/5-nodes/7-colorize/4-surface/01-weathering.html
+Export	导出	ex	输出	/3gaea3/5-nodes/8-output/1-assets/01-export.html
+Mesher	网格导出	me	输出	/3gaea3/5-nodes/8-output/1-assets/02-mesher.html
+PointCloud	点云	pc	输出	/3gaea3/5-nodes/8-output/1-assets/03-point_cloud.html
+Unity	Unity 导出	un	输出	/3gaea3/5-nodes/8-output/1-assets/04-unity.html
+Unreal	Unreal 导出	ue	输出	/3gaea3/5-nodes/8-output/1-assets/05-unreal.html
+AO	环境光遮蔽	ao	输出	/3gaea3/5-nodes/8-output/2-render/01-ao.html
+Cartography	制图	crt	输出	/3gaea3/5-nodes/8-output/2-render/02-cartography.html
+Halftone	半色调		输出	/3gaea3/5-nodes/8-output/2-render/03-halftone.html
+Render	渲染	lx	输出	/3gaea3/5-nodes/8-output/2-render/04-render.html
+Shade	明暗		输出	/3gaea3/5-nodes/8-output/2-render/05-shade.html
+Sunlight	日照	si	输出	/3gaea3/5-nodes/8-output/2-render/06-sunlight.html
+TextureBaker	纹理烘焙	txb	输出	/3gaea3/5-nodes/8-output/3-utilities/01-texture_baker.html
+Chokepoint	汇接点	cp	工具	/3gaea3/5-nodes/9-utility/1-routing/01-chokepoint.html
+Combine	混合	co	工具	/3gaea3/5-nodes/9-utility/1-routing/02-combine.html
+Compare	比较	cm	工具	/3gaea3/5-nodes/9-utility/1-routing/03-compare.html
+Dummy	占位节点	dum	工具	/3gaea3/5-nodes/9-utility/1-routing/04-dummy.html
+Gate	开关门	g8	工具	/3gaea3/5-nodes/9-utility/1-routing/05-gate.html
+Layers	图层		工具	/3gaea3/5-nodes/9-utility/1-routing/06-layers.html
+LoopBegin	循环开始	lb	工具	/3gaea3/5-nodes/9-utility/1-routing/07-loop_begin.html
+LoopEnd	循环结束	le	工具	/3gaea3/5-nodes/9-utility/1-routing/08-loop_end.html
+Macro	宏		工具	/3gaea3/5-nodes/9-utility/1-routing/09-macro.html
+MacroPort	宏端口		工具	/3gaea3/5-nodes/9-utility/1-routing/10-macro_port.html
+Mixer	混合器	mx	工具	/3gaea3/5-nodes/9-utility/1-routing/11-mixer.html
+Route	路由	ro	工具	/3gaea3/5-nodes/9-utility/1-routing/12-route.html
+Switch	切换	swt	工具	/3gaea3/5-nodes/9-utility/1-routing/13-switch.html
+DetectEdges	边缘检测	dte	工具	/3gaea3/5-nodes/9-utility/2-structure/01-detect_edges.html
+Edge	边缘	ed	工具	/3gaea3/5-nodes/9-utility/2-structure/02-edge.html
+Fuzz	毛化	fz	工具	/3gaea3/5-nodes/9-utility/2-structure/03-fuzz.html
+Repeat	重复	rp	工具	/3gaea3/5-nodes/9-utility/2-structure/04-repeat.html
+Seamless	无缝平铺	sls	工具	/3gaea3/5-nodes/9-utility/2-structure/05-seamless.html
+Accumulator	累积器	cc	工具	/3gaea3/5-nodes/9-utility/3-utilities/01-accumulator.html
+DataExtractor	数据提取	de	工具	/3gaea3/5-nodes/9-utility/3-utilities/02-data_extractor.html
+Mask	遮罩	ma	工具	/3gaea3/5-nodes/9-utility/3-utilities/03-mask.html
+Math	数学运算	mth	工具	/3gaea3/5-nodes/9-utility/3-utilities/04-math.html
+Var	变量	var	工具	/3gaea3/5-nodes/9-utility/3-utilities/05-var.html
+Construction	构造		补充	
+CutNoise	切割噪声		补充	
+FileSequence	文件序列		补充	
+MacroName	宏名称		补充	
+Pond	池塘		补充	
+SpectralEmbedder	频谱嵌入		补充	

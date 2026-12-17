@@ -1,0 +1,3431 @@
+AO	环境光遮蔽
+Accumulator	累积器
+Adjust	调整
+Angle	角度
+Aperture	孔径
+BlobRemover	孤块清理
+Blob Remover	孤块清理
+Blob_Remover	孤块清理
+Blur	模糊
+Bomber	随机铺贴
+Bulbous	隆块
+Canyon	峡谷
+Cartography	制图
+Cellular	细胞噪声
+Cellular3D	三维细胞
+Cellular 3D	三维细胞
+Cellular_3D	三维细胞
+Chokepoint	汇接点
+Cliffs	悬崖
+ColorErosion	色彩侵蚀
+Color Erosion	色彩侵蚀
+Color_Erosion	色彩侵蚀
+ColorThreshold	颜色阈值
+Color Threshold	颜色阈值
+Color_Threshold	颜色阈值
+Colorize	上色
+Combine	混合
+Compare	比较
+Constant	常量
+Construction	构造
+Contours	等高线
+Cracks	裂缝
+Craggy	崎岖岩面
+Crater	陨石坑
+CraterField	陨石坑群
+Crater Field	陨石坑群
+Crater_Field	陨石坑群
+Crumble	崩解
+Curvature	曲率
+Curve	曲线
+CutNoise	切割噪声
+Cut Noise	切割噪声
+Cut_Noise	切割噪声
+DataExtractor	数据提取
+Data Extractor	数据提取
+Data_Extractor	数据提取
+Debris	碎屑
+Deflate	压低起伏
+Denoise	降噪
+DetectEdges	边缘检测
+Detect Edges	边缘检测
+Detect_Edges	边缘检测
+DirectionalWarp	定向扭曲
+Directional Warp	定向扭曲
+Directional_Warp	定向扭曲
+Distance	距离
+Distress	磨损
+DotNoise	点状噪声
+Dot Noise	点状噪声
+Dot_Noise	点状噪声
+Draw	绘制
+DriftNoise	漂移噪声
+Drift Noise	漂移噪声
+Drift_Noise	漂移噪声
+Dummy	占位节点
+Dunes	沙丘
+Dusting	薄层覆盖
+Erosion	水力侵蚀
+Erosion2	水力侵蚀 2
+Erosion 2	水力侵蚀 2
+Erosion_2	水力侵蚀 2
+Export	导出
+Export...	导出…
+Export…	导出…
+Extend	扩展
+FileSequence	文件序列
+File Sequence	文件序列
+File_Sequence	文件序列
+Filter	滤镜
+Flip	翻转
+FloodFill	漫水填充
+Flood Fill	漫水填充
+Flood_Fill	漫水填充
+Flow	流向
+Fold	褶皱
+FractalTerraces	分形台地
+Fractal Terraces	分形台地
+Fractal_Terraces	分形台地
+Fracture	断裂
+Fuzz	毛化
+Gabor	伽柏噪声
+Gamma	伽马
+Gate	开关门
+Glaciation	冰蚀
+Glacier	冰川
+Gradient	渐变
+GraphicEQ	图形均衡器
+Graphic EQ	图形均衡器
+Graphic_EQ	图形均衡器
+Grid	网格
+GroundTexture	地表纹理
+Ground Texture	地表纹理
+Ground_Texture	地表纹理
+Halftone	半色调
+Heal	修复
+Height	高度
+Hillify	丘陵化
+HydroFix	水文修复
+Hydro Fix	水文修复
+Hydro_Fix	水文修复
+IceFloe	浮冰
+Ice Floe	浮冰
+Ice_Floe	浮冰
+Import	导入
+Import...	导入…
+Import…	导入…
+Island	岛屿
+Lake	湖泊
+Layers	图层
+Lichtenberg	利希滕贝格纹
+LineNoise	线状噪声
+Line Noise	线状噪声
+Line_Noise	线状噪声
+LoopBegin	循环开始
+Loop Begin	循环开始
+Loop_Begin	循环开始
+LoopEnd	循环结束
+Loop End	循环结束
+Loop_End	循环结束
+Macro	宏
+MacroName	宏名称
+Macro Name	宏名称
+Macro_Name	宏名称
+MacroPort	宏端口
+Macro Port	宏端口
+Macro_Port	宏端口
+Mask	遮罩
+Match	匹配
+Math	数学运算
+Median	中值
+Mesher	网格导出
+Meshify	网格化
+Minerals	矿物
+Mixer	混合器
+Mountain	山峰
+MountainRange	山脉
+Mountain Range	山脉
+Mountain_Range	山脉
+MountainSide	山坡
+Mountain Side	山坡
+Mountain_Side	山坡
+MultiFractal	多重分形
+Multi Fractal	多重分形
+Multi_Fractal	多重分形
+Noise	噪声
+Normals	法线
+Occlusion	遮蔽
+Origami	折纸
+Outcrops	露岩
+Parametric	参数化
+Pattern	图案
+Peaks	群峰
+Perlin	柏林噪声
+Pixelate	像素化
+Plates	板块
+Pockmarks	凹坑
+PointCloud	点云
+Point Cloud	点云
+Point_Cloud	点云
+Pond	池塘
+RGB	RGB 颜色
+Recurve	曲线重塑
+Render	渲染
+Repeat	重复
+Ridge	山脊
+Rivers	河流
+Road	道路
+RockMap	岩石分布
+Rock Map	岩石分布
+Rock_Map	岩石分布
+RockNoise	岩石噪声
+Rock Noise	岩石噪声
+Rock_Noise	岩石噪声
+Rockfield	岩石场
+Rockscape	岩石地貌
+Roughen	粗糙化
+Route	路由
+Rugged	崎岖山地
+SRivers	样条河流
+S Rivers	样条河流
+S_Rivers	样条河流
+Sand	沙地
+Sandstone	砂岩
+Scree	碎石坡
+Sea	海洋
+Seamless	无缝平铺
+Sediments	沉积物
+Shade	明暗
+Shape	形状
+Shaper	塑形
+Sharpen	锐化
+Shatter	破碎
+Shear	切变
+Slope	坡度
+SlopeBlur	坡度模糊
+Slope Blur	坡度模糊
+Slope_Blur	坡度模糊
+SlopeWarp	坡度扭曲
+Slope Warp	坡度扭曲
+Slope_Warp	坡度扭曲
+Slump	滑塌
+Snow	积雪
+Snowfield	雪原
+SoftClip	柔和裁切
+Soft Clip	柔和裁切
+Soft_Clip	柔和裁切
+SpectralEmbedder	频谱嵌入
+Spectral Embedder	频谱嵌入
+Spectral_Embedder	频谱嵌入
+Steps	阶梯
+Stones	石块
+Stratify	岩层化
+Sunlight	日照
+Swirl	旋涡
+Switch	切换
+Terraces	台地
+TextureBaker	纹理烘焙
+Texture Baker	纹理烘焙
+Texture_Baker	纹理烘焙
+TextureBase	纹理基础
+Texture Base	纹理基础
+Texture_Base	纹理基础
+Texturizer	纹理生成
+Thermal	热力风化
+ThermalShaper	热力塑形
+Thermal Shaper	热力塑形
+Thermal_Shaper	热力塑形
+Threshold	阈值
+TileInput	分块输入
+Tile Input	分块输入
+Tile_Input	分块输入
+Transform	变换
+Transform3D	三维变换
+Transform 3D	三维变换
+Transform_3D	三维变换
+Trees	树木
+TriplanarDisplacement	三平面置换
+Triplanar Displacement	三平面置换
+Triplanar_Displacement	三平面置换
+Unity	Unity 导出
+Unreal	Unreal 导出
+Uplift	隆起
+Var	变量
+VariableBlur	可变模糊
+Variable Blur	可变模糊
+Variable_Blur	可变模糊
+Vector	矢量
+Volcano	火山
+Voronoi	泰森多边形
+Warp	扭曲
+WaterColor	水体颜色
+Water Color	水体颜色
+Water_Color	水体颜色
+WaveShine	波光
+Wave Shine	波光
+Wave_Shine	波光
+Weathering	风化
+Wizard	向导
+File	文件
+Edit	编辑
+View	视图
+Window	窗口
+Help	帮助
+New	新建
+New...	新建…
+New…	新建…
+Open	打开
+Open...	打开…
+Open…	打开…
+Save	保存
+Save...	保存…
+Save…	保存…
+Save As	另存为
+Save_As	另存为
+SaveAs	另存为
+Save As...	另存为…
+Save As…	另存为…
+Open Recent	打开最近文件
+Open_Recent	打开最近文件
+OpenRecent	打开最近文件
+Recent	最近使用
+Close	关闭
+Close All	全部关闭
+Close_All	全部关闭
+CloseAll	全部关闭
+Exit	退出
+Quit	退出
+Settings	设置
+Settings...	设置…
+Settings…	设置…
+Preferences	首选项
+Preferences...	首选项…
+Preferences…	首选项…
+Options	选项
+Options...	选项…
+Options…	选项…
+Tools	工具
+About	关于
+Undo	撤销
+Redo	重做
+Cut	剪切
+Copy	复制
+Paste	粘贴
+Delete	删除
+Duplicate	创建副本
+Select All	全选
+Select_All	全选
+SelectAll	全选
+Clear	清除
+Reset	重置
+Cancel	取消
+Yes	是
+No	否
+OK	确定
+Apply	应用
+Continue	继续
+Back	返回
+Next	下一步
+Finish	完成
+Done	完成
+Start	开始
+Stop	停止
+Pause	暂停
+Resume	继续
+Add	添加
+Remove	移除
+Update	更新
+Rename	重命名
+Search	搜索
+Search...	搜索…
+Search…	搜索…
+Browse	浏览
+Browse...	浏览…
+Browse…	浏览…
+Load	载入
+Create	创建
+Learn	学习
+Documentation	文档
+Examples	示例
+Samples	样例
+Templates	模板
+Recent Files	最近文件
+Recent_Files	最近文件
+RecentFiles	最近文件
+Recent Projects	最近项目
+Recent_Projects	最近项目
+RecentProjects	最近项目
+New Terrain	新建地形
+New_Terrain	新建地形
+NewTerrain	新建地形
+New Terrain...	新建地形…
+New Terrain…	新建地形…
+Open Terrain	打开地形
+Open_Terrain	打开地形
+OpenTerrain	打开地形
+Open Terrain...	打开地形…
+Open Terrain…	打开地形…
+Save Terrain	保存地形
+Save_Terrain	保存地形
+SaveTerrain	保存地形
+Save Terrain As	地形另存为
+Save_Terrain_As	地形另存为
+SaveTerrainAs	地形另存为
+Save Terrain As...	地形另存为…
+Save Terrain As…	地形另存为…
+New Project	新建项目
+New_Project	新建项目
+NewProject	新建项目
+New Project...	新建项目…
+New Project…	新建项目…
+Open Project	打开项目
+Open_Project	打开项目
+OpenProject	打开项目
+Open Project...	打开项目…
+Open Project…	打开项目…
+Start Page	起始页
+Start_Page	起始页
+StartPage	起始页
+Welcome	欢迎
+Welcome to Gaea	欢迎使用 Gaea
+Welcome_to_Gaea	欢迎使用 Gaea
+WelcometoGaea	欢迎使用 Gaea
+What's New	更新内容
+What's_New	更新内容
+What'sNew	更新内容
+Check for Updates	检查更新
+Check_for_Updates	检查更新
+CheckforUpdates	检查更新
+Getting Started	快速入门
+Getting_Started	快速入门
+GettingStarted	快速入门
+Blank	空白
+Empty	空白
+Default	默认
+Workspace	工作区
+Workspaces	工作区
+Layout	布局
+Layouts	布局
+Reset Layout	重置布局
+Reset_Layout	重置布局
+ResetLayout	重置布局
+Viewport	视口
+3D View	三维视图
+3D_View	三维视图
+3DView	三维视图
+2D View	二维视图
+2D_View	二维视图
+2DView	二维视图
+Toolbox	工具箱
+Graph	节点图
+Explorer	资源管理器
+Properties	属性
+Build	构建
+Build...	构建…
+Build…	构建…
+Assets	资产
+Variables	变量
+Readouts	读数
+Connections	连接
+Nodes	节点
+Node	节点
+Node Graph	节点图
+Node_Graph	节点图
+NodeGraph	节点图
+Graph Options	节点图选项
+Graph_Options	节点图选项
+GraphOptions	节点图选项
+Build Settings	构建设置
+Build_Settings	构建设置
+BuildSettings	构建设置
+Build Manager	构建管理器
+Build_Manager	构建管理器
+BuildManager	构建管理器
+Build Resolution	构建分辨率
+Build_Resolution	构建分辨率
+BuildResolution	构建分辨率
+Start Build	开始构建
+Start_Build	开始构建
+StartBuild	开始构建
+Build Now	立即构建
+Build_Now	立即构建
+BuildNow	立即构建
+Build Options	构建选项
+Build_Options	构建选项
+BuildOptions	构建选项
+Build Folder	构建文件夹
+Build_Folder	构建文件夹
+BuildFolder	构建文件夹
+Resolution	分辨率
+Preview	预览
+Preview Resolution	预览分辨率
+Preview_Resolution	预览分辨率
+PreviewResolution	预览分辨率
+Terrain	地形
+Terrain Definition	地形定义
+Terrain_Definition	地形定义
+TerrainDefinition	地形定义
+Terrain Scale	地形比例
+Terrain_Scale	地形比例
+TerrainScale	地形比例
+World	世界
+Lighting	光照
+Light	光源
+Camera	相机
+Water	水体
+Color	颜色
+Material	材质
+Materials	材质
+Environment	环境
+Display	显示
+Information	信息
+Details	细节
+General	常规
+Advanced	高级
+Advanced Settings	高级设置
+Advanced_Settings	高级设置
+AdvancedSettings	高级设置
+Basic	基础
+Extended	扩展
+Primitive	基础
+Primitives	基础图元
+Landscape	景观
+Modify	修改
+Effect	效果
+Effects	效果
+Profile	剖面
+Surface	表面
+Utilities	实用工具
+Utility	工具
+Rocky	岩石
+Scatter	散布
+Structure	结构
+Superficial	表层
+Terrace	台地
+Simulate	模拟
+Vegetation	植被
+Derive	衍生
+Aspect	坡向与形态
+Generative	生成遮罩
+Texture	纹理
+Output	输出
+Routing	路由
+Data	数据
+Favorites	收藏
+All	全部
+All Nodes	所有节点
+All_Nodes	所有节点
+AllNodes	所有节点
+Pinned	固定
+Pin	固定
+Unpin	取消固定
+Search Nodes	搜索节点
+Search_Nodes	搜索节点
+SearchNodes	搜索节点
+Search Nodes...	搜索节点…
+Search Nodes…	搜索节点…
+Add Node	添加节点
+Add_Node	添加节点
+AddNode	添加节点
+Insert Node	插入节点
+Insert_Node	插入节点
+InsertNode	插入节点
+Group	编组
+Ungroup	取消编组
+Disable	禁用
+Enable	启用
+Bypass	旁路
+Active	活动
+Inactive	未激活
+Save All	全部保存
+Save_All	全部保存
+SaveAll	全部保存
+Open Folder	打开文件夹
+Open_Folder	打开文件夹
+OpenFolder	打开文件夹
+Auto	自动
+Manual	手动
+Custom	自定义
+Quality	质量
+Low	低
+Medium	中
+High	高
+Ultra	极高
+Draft	草稿
+Final	最终
+Auto Save	自动保存
+Auto_Save	自动保存
+Autosave	自动保存
+Performance	性能
+Application	应用程序
+Interface	界面
+Appearance	外观
+Cache	缓存
+History	历史记录
+Keyboard Shortcuts	快捷键
+Keyboard_Shortcuts	快捷键
+KeyboardShortcuts	快捷键
+Shortcuts	快捷键
+Recent Terrains	最近地形
+Recent_Terrains	最近地形
+RecentTerrains	最近地形
+Default Layout	默认布局
+Default_Layout	默认布局
+DefaultLayout	默认布局
+New File	新建文件
+New_File	新建文件
+NewFile	新建文件
+New File...	新建文件…
+New File…	新建文件…
+Open File	打开文件
+Open_File	打开文件
+OpenFile	打开文件
+Open File...	打开文件…
+Open File…	打开文件…
+Save File	保存文件
+Save_File	保存文件
+SaveFile	保存文件
+Project	项目
+Projects	项目
+Getting Started with Gaea	入门指南
+Getting_Started_with_Gaea	入门指南
+GettingStartedwithGaea	入门指南
+Tutorials	教程
+Community	社区
+Support	支持
+Refresh	刷新
+Ready	就绪
+Show	显示
+Hide	隐藏
+Input	输入
+Inputs	输入
+Outputs	输出
+Main	主面板
+Primary	主要
+Secondary	次要
+Type	类型
+Style	样式
+Mode	模式
+Scale	缩放
+Sharpness	锐利度
+Distribution	分布
+Stretch	拉伸
+Bulk	体量
+Seed	种子值
+Downcutting	下切侵蚀
+Uplift Remants	残余隆起
+Uplift_Remants	残余隆起
+UpliftRemants	残余隆起
+Deposits	沉积
+Balance Slope	平衡坡度
+Balance_Slope	平衡坡度
+BalanceSlope	平衡坡度
+Gain	增益
+Location	位置
+Standalone	孤立主峰
+Stratification	分层
+Strata	岩层
+Inclusive	包含边界
+Strata Thickness	岩层厚度
+Strata_Thickness	岩层厚度
+StrataThickness	岩层厚度
+Direction	方向
+Intensity	强度
+Convexity	凸度
+Strata Seed	岩层种子
+Strata_Seed	岩层种子
+StrataSeed	岩层种子
+Generate	生成
+Duration	持续时间
+Erosion Scale	侵蚀缩放
+Erosion_Scale	侵蚀缩放
+ErosionScale	侵蚀缩放
+No Erosion	无侵蚀
+No_Erosion	无侵蚀
+NoErosion	无侵蚀
+Sediment Discharge	泥沙排放
+Sediment_Discharge	泥沙排放
+SedimentDischarge	泥沙排放
+Suspended Load	悬移质
+Suspended_Load	悬移质
+SuspendedLoad	悬移质
+Discharge Angle	排放角度
+Discharge_Angle	排放角度
+DischargeAngle	排放角度
+Bed Load	推移质
+Bed_Load	推移质
+BedLoad	推移质
+Coarse Sediments	粗颗粒沉积
+Coarse_Sediments	粗颗粒沉积
+CoarseSediments	粗颗粒沉积
+Deposition Boost	增强沉积
+Deposition_Boost	增强沉积
+DepositionBoost	增强沉积
+Detail Scale	细节缩放
+Detail_Scale	细节缩放
+DetailScale	细节缩放
+Orographic Influence	地形影响
+Orographic_Influence	地形影响
+OrographicInfluence	地形影响
+Directional Precipitation	定向降水
+Directional_Precipitation	定向降水
+DirectionalPrecipitation	定向降水
+Rain Shadow	雨影
+Rain_Shadow	雨影
+RainShadow	雨影
+Altitude	海拔
+Reverse	反向
+Rock Softness	岩石软度
+Rock_Softness	岩石软度
+RockSoftness	岩石软度
+Strength	强度
+Size	尺寸
+Z Scale	垂直缩放
+Z_Scale	垂直缩放
+ZScale	垂直缩放
+Warp Source	扭曲源
+Warp_Source	扭曲源
+WarpSource	扭曲源
+Automatic Size	自动尺寸
+Automatic_Size	自动尺寸
+AutomaticSize	自动尺寸
+Target Size	目标尺寸
+Target_Size	目标尺寸
+TargetSize	目标尺寸
+Dont Resize Textures	保留纹理尺寸
+Dont_Resize_Textures	保留纹理尺寸
+DontResizeTextures	保留纹理尺寸
+LOD Info	细节层级信息
+LOD_Info	细节层级信息
+LODInfo	细节层级信息
+Naming	命名
+Unreal Friendly Naming	虚幻兼容命名
+Unreal_Friendly_Naming	虚幻兼容命名
+UnrealFriendlyNaming	虚幻兼容命名
+Add Input	添加输入
+Add_Input	添加输入
+AddInput	添加输入
+Swap Inputs	交换输入
+Swap_Inputs	交换输入
+SwapInputs	交换输入
+Combine Mode	合成模式
+Combine_Mode	合成模式
+CombineMode	合成模式
+Blend Mode	混合模式
+Blend_Mode	混合模式
+BlendMode	混合模式
+Expansive	广袤山体
+Imposing	雄伟山体
+Gentle	平缓山丘
+Classic	经典
+Alpine	高山
+Preserving	保形
+Blend	混合
+Transpose	转置
+Embed	嵌入
+Insert	插入
+Wear Mode	磨损模式
+Wear_Mode	磨损模式
+WearMode	磨损模式
+Bake	烘焙
+New from Template	从模板新建
+New_from_template	从模板新建
+Newfromtemplate	从模板新建
+Open Examples	打开示例
+Open_Examples	打开示例
+OpenExamples	打开示例
+Open Last	打开上次文件
+Open_Last	打开上次文件
+OpenLast	打开上次文件
+Start Dialog	启动窗口
+Start_Dialog	启动窗口
+StartDialog	启动窗口
+Save incremental	增量保存
+Save_incremental	增量保存
+Saveincremental	增量保存
+Repair File	修复文件
+Repair_File	修复文件
+RepairFile	修复文件
+Share	分享
+Save terrain?	保存地形？
+Save_terrain?	保存地形？
+Saveterrain?	保存地形？
+There are unsaved changes in the current terrain. Do you want to save the current terrain before proceeding?	当前地形有未保存的修改。继续之前要保存吗？
+There_are_unsaved_changes_in_the_current_terrain._Do_you_want_to_save_the_current_terrain_before_proceeding?	当前地形有未保存的修改。继续之前要保存吗？
+Thereareunsavedchangesinthecurrentterrain.Doyouwanttosavethecurrentterrainbeforeproceeding?	当前地形有未保存的修改。继续之前要保存吗？
+Idle	空闲
+Toggle Node Metrics	切换节点统计
+Toggle_Node_Metrics	切换节点统计
+ToggleNodeMetrics	切换节点统计
+Port	端口
+Out	输出
+Execute Build	执行构建
+Execute_Build	执行构建
+ExecuteBuild	执行构建
+Execute Batch	批量构建
+Execute_Batch	批量构建
+ExecuteBatch	批量构建
+Close File	关闭文件
+Close_File	关闭文件
+CloseFile	关闭文件
+Add Graph	添加节点图
+Add_Graph	添加节点图
+AddGraph	添加节点图
+Project Settings	项目设置
+Project_Settings	项目设置
+ProjectSettings	项目设置
+Node Properties	节点属性
+Node_Properties	节点属性
+NodeProperties	节点属性
+Project Manager	项目管理
+Project_Manager	项目管理
+ProjectManager	项目管理
+New Graph	新建节点图
+New_Graph	新建节点图
+NewGraph	新建节点图
+Graph Settings	节点图设置
+Graph_Settings	节点图设置
+GraphSettings	节点图设置
+Reset Camera	重置相机
+Reset_Camera	重置相机
+ResetCamera	重置相机
+Preview Settings	预览设置
+Preview_Settings	预览设置
+PreviewSettings	预览设置
+Show Grid	显示网格
+Show_Grid	显示网格
+ShowGrid	显示网格
+Open in Explorer	在资源管理器中打开
+Open_in_Explorer	在资源管理器中打开
+OpeninExplorer	在资源管理器中打开
+About Gaea	关于 Gaea
+About_Gaea	关于 Gaea
+AboutGaea	关于 Gaea
+Gaea Documentation	使用文档
+Gaea_Documentation	使用文档
+GaeaDocumentation	使用文档
+Node Reference	节点参考
+Node_Reference	节点参考
+NodeReference	节点参考
+Search for nodes	搜索节点
+Search_for_nodes	搜索节点
+Searchfornodes	搜索节点
+Node Help	节点帮助
+Node_Help	节点帮助
+NodeHelp	节点帮助
+Quick Start	快速开始
+Quick_Start	快速开始
+QuickStart	快速开始
+Template	模板
+Blank Terrain	空白地形
+Blank_Terrain	空白地形
+BlankTerrain	空白地形
+Start with a blank terrain	从空白地形开始
+Start_with_a_blank_terrain	从空白地形开始
+Startwithablankterrain	从空白地形开始
+Open an existing terrain	打开已有地形
+Open_an_existing_terrain	打开已有地形
+Openanexistingterrain	打开已有地形
+Open Existing	打开已有项目
+Open_Existing	打开已有项目
+OpenExisting	打开已有项目
+Start New	新建
+Start_New	新建
+StartNew	新建
+Welcome to Gaea 3.0	欢迎使用 Gaea 3.0
+Welcome_to_Gaea_3.0	欢迎使用 Gaea 3.0
+WelcometoGaea3.0	欢迎使用 Gaea 3.0
+Show on startup	启动时显示
+Show_on_startup	启动时显示
+Showonstartup	启动时显示
+Show this dialog at startup	启动时显示此窗口
+Show_this_dialog_at_startup	启动时显示此窗口
+Showthisdialogatstartup	启动时显示此窗口
+Don't show again	不再显示
+Don't_show_again	不再显示
+Don'tshowagain	不再显示
+Do not show again	不再显示
+Do_not_show_again	不再显示
+Donotshowagain	不再显示
+Example Files	示例文件
+Example_Files	示例文件
+ExampleFiles	示例文件
+Open Example	打开示例
+Open_Example	打开示例
+OpenExample	打开示例
+View All	查看全部
+View_All	查看全部
+ViewAll	查看全部
+Manage	管理
+Updates	更新
+Open Terrain File	打开地形文件
+Open_Terrain_File	打开地形文件
+OpenTerrainFile	打开地形文件
+Create New	新建
+Create_New	新建
+CreateNew	新建
+Create New Terrain	创建地形
+Create_New_Terrain	创建地形
+CreateNewTerrain	创建地形
+Learn Gaea	学习 Gaea
+Learn_Gaea	学习 Gaea
+LearnGaea	学习 Gaea
+Training	培训
+Video Tutorials	视频教程
+Video_Tutorials	视频教程
+VideoTutorials	视频教程
+License	许可证
+Close Window	关闭窗口
+Close_Window	关闭窗口
+CloseWindow	关闭窗口
+Open Selected	打开所选项
+Open_Selected	打开所选项
+OpenSelected	打开所选项
+Color Production	色彩制作
+Color_Production	色彩制作
+ColorProduction	色彩制作
+Workflow	工作流程
+Model	模型
+Surface Details	表面细节
+Surface_Details	表面细节
+SurfaceDetails	表面细节
+Start Building	开始构建
+Start_Building	开始构建
+StartBuilding	开始构建
+Move	移动
+Zoom	缩放
+Zoom In	放大
+Zoom_In	放大
+ZoomIn	放大
+Zoom Out	缩小
+Zoom_Out	缩小
+ZoomOut	缩小
+Fit to View	适应视图
+Fit_to_View	适应视图
+FittoView	适应视图
+Frame All	显示全部
+Frame_All	显示全部
+FrameAll	显示全部
+Frame Selected	聚焦所选
+Frame_Selected	聚焦所选
+FrameSelected	聚焦所选
+Lock	锁定
+Unlock	解锁
+Preview Mode	预览模式
+Preview_Mode	预览模式
+PreviewMode	预览模式
+Add Bookmark	添加书签
+Add_Bookmark	添加书签
+AddBookmark	添加书签
+Bookmarks	书签
+Show All	全部显示
+Show_All	全部显示
+ShowAll	全部显示
+More	更多
+More...	更多…
+More…	更多…
+Restore Defaults	恢复默认
+Restore_Defaults	恢复默认
+RestoreDefaults	恢复默认
+Name	名称
+Description	说明
+Version	版本
+Select	选择
+Copy to Clipboard	复制到剪贴板
+Copy_to_Clipboard	复制到剪贴板
+CopytoClipboard	复制到剪贴板
+Copy Properties	复制属性
+Copy_Properties	复制属性
+CopyProperties	复制属性
+Paste Properties	粘贴属性
+Paste_Properties	粘贴属性
+PasteProperties	粘贴属性
+New Graph Tab	新建节点图标签
+New_Graph_Tab	新建节点图标签
+NewGraphTab	新建节点图标签
+Add Note	添加注释
+Add_Note	添加注释
+AddNote	添加注释
+Extents	显示全图
+Reset Zoom	重置缩放
+Reset_Zoom	重置缩放
+ResetZoom	重置缩放
+Selection	所选内容
+Graph Surface	节点图画布
+Graph_Surface	节点图画布
+GraphSurface	节点图画布
+Snap to Grid	吸附到网格
+Snap_to_Grid	吸附到网格
+SnaptoGrid	吸附到网格
+Snap to Items	吸附到对象
+Snap_to_Items	吸附到对象
+SnaptoItems	吸附到对象
+Combine nodes	混合节点
+Combine_nodes	混合节点
+Combinenodes	混合节点
+Move to Tab	移至标签页
+Move_to_Tab	移至标签页
+MovetoTab	移至标签页
+Bake Selected	烘焙选中项
+Bake_Selected	烘焙选中项
+BakeSelected	烘焙选中项
+Bake Required Nodes	烘焙所需节点
+Bake_Required_Nodes	烘焙所需节点
+BakeRequiredNodes	烘焙所需节点
+Force load baked cache	强制加载烘焙缓存
+Force_load_baked_cache	强制加载烘焙缓存
+Forceloadbakedcache	强制加载烘焙缓存
+Unbake Selected	取消选中项烘焙
+Unbake_Selected	取消选中项烘焙
+UnbakeSelected	取消选中项烘焙
+Unbake All	取消全部烘焙
+Unbake_All	取消全部烘焙
+UnbakeAll	取消全部烘焙
+Cache to Disk	缓存到磁盘
+Cache_to_Disk	缓存到磁盘
+CachetoDisk	缓存到磁盘
+When closing file	关闭文件时
+When_closing_file	关闭文件时
+Whenclosingfile	关闭文件时
+When Idle	空闲时
+When_Idle	空闲时
+WhenIdle	空闲时
+Delete Cache	删除缓存
+Delete_Cache	删除缓存
+DeleteCache	删除缓存
+Set Node Color	设置节点颜色
+Set_Node_Color	设置节点颜色
+SetNodeColor	设置节点颜色
+Clear Color	清除颜色
+Clear_Color	清除颜色
+ClearColor	清除颜色
+Orange	橙色
+LightOrange	浅橙
+Light Orange	浅橙
+Light_Orange	浅橙
+Yellow	黄色
+Lime	黄绿
+Olive	橄榄绿
+Green	绿色
+Teal	青绿
+DarkBlue	深蓝
+Dark Blue	深蓝
+Dark_Blue	深蓝
+Blue	蓝色
+Purple	紫色
+Magenta	品红
+Pink	粉色
+Gray	灰色
+Tan	棕褐色
+DarkYellow	深黄
+Dark Yellow	深黄
+Dark_Yellow	深黄
+Brown	棕色
+Override Resolution	覆盖分辨率
+Override_Resolution	覆盖分辨率
+OverrideResolution	覆盖分辨率
+Do not override	不覆盖
+Do_not_override	不覆盖
+Donotoverride	不覆盖
+Presets	预设
+Regions	区域
+Engine Active	启用引擎
+Engine_Active	启用引擎
+EngineActive	启用引擎
+Clean Memory	清理内存
+Clean_Memory	清理内存
+CleanMemory	清理内存
+Clear Cache	清空缓存
+Clear_Cache	清空缓存
+ClearCache	清空缓存
+Screenshot	截图
+Save Screenshot	保存截图
+Save_Screenshot	保存截图
+SaveScreenshot	保存截图
+Save Graph Screenshot as	节点图截图另存为
+Save_Graph_Screenshot_as	节点图截图另存为
+SaveGraphScreenshotas	节点图截图另存为
+Save Viewport Screenshot as	视口截图另存为
+Save_Viewport_Screenshot_as	视口截图另存为
+SaveViewportScreenshotas	视口截图另存为
+Open Screenshots Folder	打开截图目录
+Open_Screenshots_Folder	打开截图目录
+OpenScreenshotsFolder	打开截图目录
+Record Animations	录制动画
+Record_Animations	录制动画
+RecordAnimations	录制动画
+Flyby	飞越
+Turntable	转台
+Build and Export	构建并导出
+Build_and_Export	构建并导出
+BuildandExport	构建并导出
+Open Build Folder	打开构建目录
+Open_Build_Folder	打开构建目录
+OpenBuildFolder	打开构建目录
+Build Stack	构建队列
+Build_Stack	构建队列
+BuildStack	构建队列
+Execute Batch Build	执行批量构建
+Execute_Batch_Build	执行批量构建
+ExecuteBatchBuild	执行批量构建
+Execute Network Build	执行网络构建
+Execute_Network_Build	执行网络构建
+ExecuteNetworkBuild	执行网络构建
+Reports	报告
+Statistics	统计
+Migration	迁移
+Interface Scale	界面缩放
+Interface_Scale	界面缩放
+InterfaceScale	界面缩放
+Plugins	插件
+Help for Plugins	插件帮助
+Help_for_Plugins	插件帮助
+HelpforPlugins	插件帮助
+Artifact Explorer	构建产物浏览器
+Artifact_Explorer	构建产物浏览器
+ArtifactExplorer	构建产物浏览器
+Verbose Logging	详细日志
+Verbose_Logging	详细日志
+VerboseLogging	详细日志
+Windows	窗口列表
+Load Layout	加载布局
+Load_Layout	加载布局
+LoadLayout	加载布局
+Save Layout	保存布局
+Save_Layout	保存布局
+SaveLayout	保存布局
+Save Current as Default	设当前布局为默认
+Save_Current_as_Default	设当前布局为默认
+SaveCurrentasDefault	设当前布局为默认
+Remember Layout on Close	关闭时记住布局
+Remember_Layout_on_Close	关闭时记住布局
+RememberLayoutonClose	关闭时记住布局
+User Guide	用户指南
+User_Guide	用户指南
+UserGuide	用户指南
+Shortcut Reference	快捷键速查
+Shortcut_Reference	快捷键速查
+ShortcutReference	快捷键速查
+What's new in this version?	本版更新内容
+What's_new_in_this_version?	本版更新内容
+What'snewinthisversion?	本版更新内容
+Manage License	管理许可证
+Manage_License	管理许可证
+ManageLicense	管理许可证
+Diagnostics	诊断
+Create blank file	新建空白文件
+Create_blank_file	新建空白文件
+Createblankfile	新建空白文件
+Example Explorer	示例浏览器
+Example_Explorer	示例浏览器
+ExampleExplorer	示例浏览器
+Enter a filename to search	输入文件名搜索
+Enter_a_filename_to_search	输入文件名搜索
+Enterafilenametosearch	输入文件名搜索
+What's New in Gaea 3	新版功能介绍
+What's_New_in_Gaea_3	新版功能介绍
+What'sNewinGaea3	新版功能介绍
+Load License	加载许可证
+Load_License	加载许可证
+LoadLicense	加载许可证
+CPU Performance Warning	处理器性能提示
+CPU_Performance_Warning	处理器性能提示
+CPUPerformanceWarning	处理器性能提示
+Gaea could not initialize the optimized JIT CPU backend and is using the slower AOT fallback instead. This may reduce CPU computation performance, but does not affect GPU acceleration.	处理器即时编译后端未能启动，已改用预编译后端。处理器计算可能变慢，显卡加速不受影响。
+Gaea_could_not_initialize_the_optimized_JIT_CPU_backend_and_is_using_the_slower_AOT_fallback_instead._This_may_reduce_CPU_computation_performance,_but_does_not_affect_GPU_acceleration.	处理器即时编译后端未能启动，已改用预编译后端。处理器计算可能变慢，显卡加速不受影响。
+GaeacouldnotinitializetheoptimizedJITCPUbackendandisusingtheslowerAOTfallbackinstead.ThismayreduceCPUcomputationperformance,butdoesnotaffectGPUacceleration.	处理器即时编译后端未能启动，已改用预编译后端。处理器计算可能变慢，显卡加速不受影响。
+Would you like to generate a diagnostics log to help us investigate the issue?	是否生成诊断日志以帮助排查问题？
+Would_you_like_to_generate_a_diagnostics_log_to_help_us_investigate_the_issue?	是否生成诊断日志以帮助排查问题？
+Wouldyouliketogenerateadiagnosticslogtohelpusinvestigatetheissue?	是否生成诊断日志以帮助排查问题？
+In	输入
+State	状态
+Built	已构建
+Building	构建中
+Error	错误
+Open Build Location	打开构建位置
+Open_Build_Location	打开构建位置
+OpenBuildLocation	打开构建位置
+Output Settings	输出设置
+Output_Settings	输出设置
+OutputSettings	输出设置
+Build Type	构建类型
+Build_Type	构建类型
+BuildType	构建类型
+Build Region	构建区域
+Build_Region	构建区域
+BuildRegion	构建区域
+Region	区域
+Normal	标准
+Destination	目标
+Compression	压缩
+Filename	文件名
+File Name	文件名
+File_Name	文件名
+File Format	文件格式
+File_Format	文件格式
+FileFormat	文件格式
+File Path	文件路径
+File_Path	文件路径
+FilePath	文件路径
+Folder	文件夹
+Path	路径
+Save Changes	保存更改
+Save_Changes	保存更改
+SaveChanges	保存更改
+Suffix	后缀
+Prefix	前缀
+Resolution Override	覆盖分辨率
+Resolution_Override	覆盖分辨率
+ResolutionOverride	覆盖分辨率
+Tiled	分块
+Single	单个
+Split	拆分
+Export Settings	导出设置
+Export_Settings	导出设置
+ExportSettings	导出设置
+Output Folder	输出文件夹
+Output_Folder	输出文件夹
+OutputFolder	输出文件夹
+Build Nodes	构建节点
+Build_Nodes	构建节点
+BuildNodes	构建节点
+Nodes to Build	待构建节点
+Nodes_to_Build	待构建节点
+NodestoBuild	待构建节点
+Open Output Folder	打开输出文件夹
+Open_Output_Folder	打开输出文件夹
+OpenOutputFolder	打开输出文件夹
+Overwrite existing files	覆盖已有文件
+Overwrite_existing_files	覆盖已有文件
+Overwriteexistingfiles	覆盖已有文件
+Build All	全部构建
+Build_All	全部构建
+BuildAll	全部构建
+Mark for Export	标记导出
+Mark_for_Export	标记导出
+MarkforExport	标记导出
+Mark for Build	标记构建
+Mark_for_Build	标记构建
+MarkforBuild	标记构建
+Unmark for Export	取消导出标记
+Unmark_for_Export	取消导出标记
+UnmarkforExport	取消导出标记
+Go to Node	定位节点
+Go_to_Node	定位节点
+GotoNode	定位节点
+Add to Favorites	添加到收藏
+Add_to_Favorites	添加到收藏
+AddtoFavorites	添加到收藏
+Remove from Favorites	取消收藏
+Remove_from_Favorites	取消收藏
+RemovefromFavorites	取消收藏
+Randomize Seed	随机种子
+Randomize_Seed	随机种子
+RandomizeSeed	随机种子
+Reset to Default	恢复默认值
+Reset_to_Default	恢复默认值
+ResettoDefault	恢复默认值
+Insert After	在后方插入
+Insert_After	在后方插入
+InsertAfter	在后方插入
+Auto Layout	自动布局
+Auto_Layout	自动布局
+AutoLayout	自动布局
+Terrain Width	地形宽度
+Terrain_Width	地形宽度
+TerrainWidth	地形宽度
+Terrain Height	地形高度
+Terrain_Height	地形高度
+TerrainHeight	地形高度
+Height Scale	高度缩放
+Height_Scale	高度缩放
+HeightScale	高度缩放
+Real World Scale	真实比例
+Real_World_Scale	真实比例
+RealWorldScale	真实比例
+Physical Size	物理尺寸
+Physical_Size	物理尺寸
+PhysicalSize	物理尺寸
+Unit	单位
+Units	单位
+Sun	太阳
+Sky	天空
+View Options	视图选项
+View_Options	视图选项
+ViewOptions	视图选项
+Viewport Settings	视口设置
+Viewport_Settings	视口设置
+ViewportSettings	视口设置
+Perspective	透视
+Orthographic	正交
+Wireframe	线框
+Top	顶视
+Front	前视
+Bottom	底部
+Side	侧视
+Tooltips	工具提示
+Language	语言
+System	系统
+Memory	内存
+Processor	处理器
+Limits	限制
+User Interface	用户界面
+User_Interface	用户界面
+UserInterface	用户界面
+Home	首页
+Restore	还原
+On	开
+Off	关
+Enabled	已启用
+Disabled	已禁用
+Properties Panel	属性面板
+Properties_Panel	属性面板
+PropertiesPanel	属性面板
+Time	时间
+Progress	进度
+Status	状态
+Copy Name	复制名称
+Copy_Name	复制名称
+CopyName	复制名称
+Help Center	帮助中心
+Help_Center	帮助中心
+HelpCenter	帮助中心
+Reset View	重置视图
+Reset_View	重置视图
+ResetView	重置视图
+Node Settings	节点设置
+Node_Settings	节点设置
+NodeSettings	节点设置
+Favorites Only	仅收藏
+Favorites_Only	仅收藏
+FavoritesOnly	仅收藏
+Diagnostics Log	诊断日志
+Diagnostics_Log	诊断日志
+DiagnosticsLog	诊断日志
+Example	示例
+Empty File	空白文件
+Empty_File	空白文件
+EmptyFile	空白文件
+New Terrain from Template	从模板新建地形
+New_Terrain_from_Template	从模板新建地形
+NewTerrainfromTemplate	从模板新建地形
+Accentuate	强化
+Accuracy	精度
+Adaptive Target Vertices	自适应目标顶点数
+Adaptive_Target_Vertices	自适应目标顶点数
+AdaptiveTargetVertices	自适应目标顶点数
+Adhered snow mass	附着雪量
+Adhered_snow_mass	附着雪量
+Adheredsnowmass	附着雪量
+Aggressive Mode	强力模式
+Aggressive_Mode	强力模式
+AggressiveMode	强力模式
+Air Density	空气密度
+Air_Density	空气密度
+AirDensity	空气密度
+Allow Unclamped	允许超出范围
+Allow_Unclamped	允许超出范围
+AllowUnclamped	允许超出范围
+Alternate Snowfall	交替降雪
+Alternate_Snowfall	交替降雪
+AlternateSnowfall	交替降雪
+Alternate Style	备选样式
+Alternate_Style	备选样式
+AlternateStyle	备选样式
+Altitude Bias	海拔偏移
+Altitude_Bias	海拔偏移
+AltitudeBias	海拔偏移
+Altitude Falloff	海拔衰减
+Altitude_Falloff	海拔衰减
+AltitudeFalloff	海拔衰减
+Ambient Color	环境色
+Ambient_Color	环境色
+AmbientColor	环境色
+Ambient Intensity	环境强度
+Ambient_Intensity	环境强度
+AmbientIntensity	环境强度
+Ambient Light	环境光
+Ambient_Light	环境光
+AmbientLight	环境光
+Ambient Occlusion	环境光遮蔽
+Ambient_Occlusion	环境光遮蔽
+AmbientOcclusion	环境光遮蔽
+Amount	数量
+Amount Multiplier	数量倍率
+Amount_Multiplier	数量倍率
+AmountMultiplier	数量倍率
+Amplitude	振幅
+Angular Diameter	角直径
+Angular_Diameter	角直径
+AngularDiameter	角直径
+Angular Jitter	角度抖动
+Angular_Jitter	角度抖动
+AngularJitter	角度抖动
+Animation Speed	动画速度
+Animation_Speed	动画速度
+AnimationSpeed	动画速度
+Anisotropy	各向异性
+Antialias	抗锯齿
+Antialiased	抗锯齿
+Antialiasing	抗锯齿
+AO Quality	遮蔽质量
+AO_Quality	遮蔽质量
+AOQuality	遮蔽质量
+Apply Tilt	应用倾斜
+Apply_Tilt	应用倾斜
+ApplyTilt	应用倾斜
+Arc Start	起始角
+Arc_Start	起始角
+ArcStart	起始角
+Arc Sweep	圆弧扫角
+Arc_Sweep	圆弧扫角
+ArcSweep	圆弧扫角
+Area Effect	区域效果
+Area_Effect	区域效果
+AreaEffect	区域效果
+Artifact Reduction	减少伪影
+Artifact_Reduction	减少伪影
+ArtifactReduction	减少伪影
+Artistic Control	艺术控制
+Artistic_Control	艺术控制
+ArtisticControl	艺术控制
+Aspect Ratio	宽高比
+Aspect_Ratio	宽高比
+AspectRatio	宽高比
+Asymmetry	不对称度
+Attenuation	衰减
+Auto Octaves	自动倍频
+Auto_Octaves	自动倍频
+AutoOctaves	自动倍频
+Autolevel	自动色阶
+Autolevel Channels	通道自动色阶
+Autolevel_Channels	通道自动色阶
+AutolevelChannels	通道自动色阶
+Automatic	自动
+Automatic Colors	自动配色
+Automatic_Colors	自动配色
+AutomaticColors	自动配色
+Autosize	自动尺寸
+Azimuth	方位角
+Base Elevation	基础海拔
+Base_Elevation	基础海拔
+BaseElevation	基础海拔
+Base Level	基准面
+Base_Level	基准面
+BaseLevel	基准面
+Bevel	倒角
+Bias	偏移
+Bias Angle	偏转角度
+Bias_Angle	偏转角度
+BiasAngle	偏转角度
+Bias Type	偏移类型
+Bias_Type	偏移类型
+BiasType	偏移类型
+Blend Layers	混合图层
+Blend_Layers	混合图层
+BlendLayers	混合图层
+Blend with Previous	与上层混合
+Blend_with_Previous	与上层混合
+BlendwithPrevious	与上层混合
+Boundary	边界
+Boundary Thickness	边界厚度
+Boundary_Thickness	边界厚度
+BoundaryThickness	边界厚度
+Breakage	破裂
+Breakage Count	破裂次数
+Breakage_Count	破裂次数
+BreakageCount	破裂次数
+Brightness	亮度
+Bucket Size	分桶大小
+Bucket_Size	分桶大小
+BucketSize	分桶大小
+Build Time	构建时间
+Build_Time	构建时间
+BuildTime	构建时间
+Caching	缓存
+CAJ Clustering	坐标抖动聚类
+CAJ_Clustering	坐标抖动聚类
+CAJClustering	坐标抖动聚类
+Candidates in Thousands	候选数（千）
+Candidates_in_Thousands	候选数（千）
+CandidatesinThousands	候选数（千）
+Capsule Length	胶囊长度
+Capsule_Length	胶囊长度
+CapsuleLength	胶囊长度
+Capture Gradient	提取渐变
+Capture_Gradient	提取渐变
+CaptureGradient	提取渐变
+Cascades	级联
+Center Pivot	中心轴点
+Center_Pivot	中心轴点
+CenterPivot	中心轴点
+Channel Depth	河道深度
+Channel_Depth	河道深度
+ChannelDepth	河道深度
+Channel Width	河道宽度
+Channel_Width	河道宽度
+ChannelWidth	河道宽度
+Chaos	混乱度
+Character	特征
+Chipped	碎裂
+Chipping	剥落
+Choice	选项
+Clamp	限制范围
+Clamp Product	限制乘积
+Clamp_Product	限制乘积
+ClampProduct	限制乘积
+Clearings	林间空地
+Clip	裁切
+Clip Mode	裁切模式
+Clip_Mode	裁切模式
+ClipMode	裁切模式
+Clipping	裁切
+Clusters	簇群
+CLUT	色彩查找表
+Coast Distance	距海岸距离
+Coast_Distance	距海岸距离
+CoastDistance	距海岸距离
+Coastal Erosion	海岸侵蚀
+Coastal_Erosion	海岸侵蚀
+CoastalErosion	海岸侵蚀
+Cohesion	内聚力
+Color Bias	色偏
+Color_Bias	色偏
+ColorBias	色偏
+Color by ID	按编号着色
+Color_by_ID	按编号着色
+ColorbyID	按编号着色
+Color Hold	保色
+Color_Hold	保色
+ColorHold	保色
+Color Management	色彩管理
+Color_Management	色彩管理
+ColorManagement	色彩管理
+Color Source	颜色来源
+Color_Source	颜色来源
+ColorSource	颜色来源
+Color Variation	颜色变化
+Color_Variation	颜色变化
+ColorVariation	颜色变化
+Colorized	已上色
+Colors	颜色
+Compensate Height	高度补偿
+Compensate_Height	高度补偿
+CompensateHeight	高度补偿
+Complexity	复杂度
+Components	组件
+Config Source	配置来源
+Config_Source	配置来源
+ConfigSource	配置来源
+Connectivity	连通性
+Construction Layers	构造图层
+Construction_Layers	构造图层
+ConstructionLayers	构造图层
+Contour Phase	等高线相位
+Contour_Phase	等高线相位
+ContourPhase	等高线相位
+Contour Spacing	等高线间距
+Contour_Spacing	等高线间距
+ContourSpacing	等高线间距
+Contour Thickness	等高线粗细
+Contour_Thickness	等高线粗细
+ContourThickness	等高线粗细
+Contrast	对比度
+Contributions	贡献量
+Convexity Bias	凸度偏移
+Convexity_Bias	凸度偏移
+ConvexityBias	凸度偏移
+Coordinate Axes Jitter	坐标轴抖动
+Coordinate_Axes_Jitter	坐标轴抖动
+CoordinateAxesJitter	坐标轴抖动
+Corner Angle	转角
+Corner_Angle	转角
+CornerAngle	转角
+Correlation	相关性
+Count	数量
+Coverage	覆盖度
+Crater Depth	坑深
+Crater_Depth	坑深
+CraterDepth	坑深
+Create Hashmap	创建哈希表
+Create_Hashmap	创建哈希表
+CreateHashmap	创建哈希表
+Create Normals	生成法线
+Create_Normals	生成法线
+CreateNormals	生成法线
+Create UVs	生成 UV
+Create U Vs	生成 UV
+Create_U_Vs	生成 UV
+CreateUVs	生成 UV
+Create Walls	生成侧壁
+Create_Walls	生成侧壁
+CreateWalls	生成侧壁
+Creep	蠕动
+Crop to Square	裁成正方形
+Crop_to_Square	裁成正方形
+CroptoSquare	裁成正方形
+Cross Thickness	十字线宽
+Cross_Thickness	十字线宽
+CrossThickness	十字线宽
+Crown Size	树冠大小
+Crown_Size	树冠大小
+CrownSize	树冠大小
+Crumble Depth	崩解深度
+Crumble_Depth	崩解深度
+CrumbleDepth	崩解深度
+Crumble Strength	崩解强度
+Crumble_Strength	崩解强度
+CrumbleStrength	崩解强度
+Curve Spline	样条曲线
+Curve_Spline	样条曲线
+CurveSpline	样条曲线
+Custom Config	自定义配置
+Custom_Config	自定义配置
+CustomConfig	自定义配置
+Custom Destination Space	自定义目标空间
+Custom_Destination_Space	自定义目标空间
+CustomDestinationSpace	自定义目标空间
+Damping	阻尼
+Darker	更暗
+Debris Amount	碎屑量
+Debris_Amount	碎屑量
+DebrisAmount	碎屑量
+Debris Size	碎屑尺寸
+Debris_Size	碎屑尺寸
+DebrisSize	碎屑尺寸
+Deep	深
+Default Value	默认值
+Default_Value	默认值
+DefaultValue	默认值
+Definition	定义
+Deformation	变形
+Density	密度
+Density Cutoff	密度截止值
+Density_Cutoff	密度截止值
+DensityCutoff	密度截止值
+Density Variation	密度变化
+Density_Variation	密度变化
+DensityVariation	密度变化
+Depth	深度
+Design Time	设计阶段
+Design_Time	设计阶段
+DesignTime	设计阶段
+Destination Space	目标空间
+Destination_Space	目标空间
+DestinationSpace	目标空间
+Detail	细节
+Detail Sensitivity	细节灵敏度
+Detail_Sensitivity	细节灵敏度
+DetailSensitivity	细节灵敏度
+Detail Size	细节尺寸
+Detail_Size	细节尺寸
+DetailSize	细节尺寸
+Detail Warp	细节扭曲
+Detail_Warp	细节扭曲
+DetailWarp	细节扭曲
+Deterministic	确定性
+Diagonal Breakage	斜向断裂
+Diagonal_Breakage	斜向断裂
+DiagonalBreakage	斜向断裂
+Diagonal Breakage Direction	斜向断裂方向
+Diagonal_Breakage_Direction	斜向断裂方向
+DiagonalBreakageDirection	斜向断裂方向
+Diffusion	扩散
+Direct Light	直射光
+Direct_Light	直射光
+DirectLight	直射光
+Directional	定向
+Directions	方向数
+Dirt	泥土
+Discard Alt in Final Build	最终构建舍弃备用输入
+Discard_Alt_in_Final_Build	最终构建舍弃备用输入
+DiscardAltinFinalBuild	最终构建舍弃备用输入
+Dispersion	离散度
+Displacement	置换
+Distance Function	距离函数
+Distance_Function	距离函数
+DistanceFunction	距离函数
+Distance Metric	距离度量
+Distance_Metric	距离度量
+DistanceMetric	距离度量
+Dot Size	点大小
+Dot_Size	点大小
+DotSize	点大小
+Draft Quality	草稿质量
+Draft_Quality	草稿质量
+DraftQuality	草稿质量
+Drop	落差
+Drop to Floor	贴地
+Drop_to_Floor	贴地
+DroptoFloor	贴地
+Edge	边缘
+Edge Behavior	边缘处理
+Edge_Behavior	边缘处理
+EdgeBehavior	边缘处理
+Edge Behaviour	边缘处理
+Edge_Behaviour	边缘处理
+EdgeBehaviour	边缘处理
+Edge Power	边缘幂次
+Edge_Power	边缘幂次
+EdgePower	边缘幂次
+Edge Profile	边缘剖面
+Edge_Profile	边缘剖面
+EdgeProfile	边缘剖面
+Edge smoothing	边缘平滑
+Edge_smoothing	边缘平滑
+Edgesmoothing	边缘平滑
+Edge Softness	边缘柔度
+Edge_Softness	边缘柔度
+EdgeSoftness	边缘柔度
+Edges	边缘
+Edit Mode	编辑模式
+Edit_Mode	编辑模式
+EditMode	编辑模式
+Emission	自发光
+End	结束
+Enforce Linear Gamma	强制线性伽马
+Enforce_Linear_Gamma	强制线性伽马
+EnforceLinearGamma	强制线性伽马
+Enforce Quantization	强制量化
+Enforce_Quantization	强制量化
+EnforceQuantization	强制量化
+Enhance	增强
+Enhance B	增强蓝色
+Enhance_B	增强蓝色
+EnhanceB	增强蓝色
+Enhance G	增强绿色
+Enhance_G	增强绿色
+EnhanceG	增强绿色
+Enhance R	增强红色
+Enhance_R	增强红色
+EnhanceR	增强红色
+Entropy	熵
+Equalize	均衡化
+Equalize Gradient	均衡渐变
+Equalize_Gradient	均衡渐变
+EqualizeGradient	均衡渐变
+Erode	侵蚀
+Existing Factors	现有因素
+Existing_Factors	现有因素
+ExistingFactors	现有因素
+Expand	扩张
+Export Headwaters	导出源头
+Export_Headwaters	导出源头
+ExportHeadwaters	导出源头
+Export Point Cloud	导出点云
+Export_Point_Cloud	导出点云
+ExportPointCloud	导出点云
+Exposure	曝光
+Expression	表达式
+Extra	额外
+Extra Cliff Details	悬崖附加细节
+Extra_Cliff_Details	悬崖附加细节
+ExtraCliffDetails	悬崖附加细节
+Extreme	极端
+Factor	系数
+Fade Edges	边缘淡出
+Fade_Edges	边缘淡出
+FadeEdges	边缘淡出
+Fallback	后备方案
+Falloff	衰减
+Falloff Jitter	衰减抖动
+Falloff_Jitter	衰减抖动
+FalloffJitter	衰减抖动
+Feather	羽化
+Feature Scale	特征尺度
+Feature_Scale	特征尺度
+FeatureScale	特征尺度
+Fit Curve	拟合曲线
+Fit_Curve	拟合曲线
+FitCurve	拟合曲线
+Flatten	压平
+Flip Y	翻转 Y
+Flip_Y	翻转 Y
+FlipY	翻转 Y
+Flood Control	洪水控制
+Flood_Control	洪水控制
+FloodControl	洪水控制
+Flow Breakage	水流断裂
+Flow_Breakage	水流断裂
+FlowBreakage	水流断裂
+Flow Breakage Depth	水流断裂深度
+Flow_Breakage_Depth	水流断裂深度
+FlowBreakageDepth	水流断裂深度
+Flow Depth	水流深度
+Flow_Depth	水流深度
+FlowDepth	水流深度
+Flow Downcutting	水流下切
+Flow_Downcutting	水流下切
+FlowDowncutting	水流下切
+Flow Length	水流长度
+Flow_Length	水流长度
+FlowLength	水流长度
+Flow Spread	水流扩散
+Flow_Spread	水流扩散
+FlowSpread	水流扩散
+Flow Strength	水流强度
+Flow_Strength	水流强度
+FlowStrength	水流强度
+Flow Variation	水流变化
+Flow_Variation	水流变化
+FlowVariation	水流变化
+Flow Volume	流量
+Flow_Volume	流量
+FlowVolume	流量
+Flows	水流
+Flows Depth	水流深度
+Flows_Depth	水流深度
+FlowsDepth	水流深度
+Folds	褶皱
+Forest	森林
+Forest Amount	森林数量
+Forest_Amount	森林数量
+ForestAmount	森林数量
+Form	形态
+Format	格式
+Formation	构造
+Fractal	分形
+Frame	帧
+Frequency	频率
+Friction	摩擦力
+Function	函数
+Gap	间隙
+Generate LODs	生成多级细节
+Generate LO Ds	生成多级细节
+Generate_LO_Ds	生成多级细节
+GenerateLODs	生成多级细节
+Generate Normals	生成法线
+Generate_Normals	生成法线
+GenerateNormals	生成法线
+Geometry	几何体
+GI	全局光照
+GI Intensity	全局光照强度
+GI_Intensity	全局光照强度
+GIIntensity	全局光照强度
+GI Ray Quality	光线质量
+GI_Ray_Quality	光线质量
+GIRayQuality	光线质量
+GI Resolution	全局光照分辨率
+GI_Resolution	全局光照分辨率
+GIResolution	全局光照分辨率
+Global	全局
+Global Scale	全局缩放
+Global_Scale	全局缩放
+GlobalScale	全局缩放
+Gradient Data	渐变数据
+Gradient_Data	渐变数据
+GradientData	渐变数据
+Gradient Style	渐变样式
+Gradient_Style	渐变样式
+GradientStyle	渐变样式
+Grainy Deposits	颗粒沉积
+Grainy_Deposits	颗粒沉积
+GrainyDeposits	颗粒沉积
+Grid Count	网格数量
+Grid_Count	网格数量
+GridCount	网格数量
+Grid Intenstity	网格强度
+Grid_Intenstity	网格强度
+GridIntenstity	网格强度
+Grid Style	网格样式
+Grid_Style	网格样式
+GridStyle	网格样式
+Grid Thickness	网格线宽
+Grid_Thickness	网格线宽
+GridThickness	网格线宽
+Gritty	砂砾感
+Ground Brightness	地面亮度
+Ground_Brightness	地面亮度
+GroundBrightness	地面亮度
+Grove Size	树丛大小
+Grove_Size	树丛大小
+GroveSize	树丛大小
+Handedness	坐标系方向
+Hardness uniformity	硬度均匀性
+Hardness_uniformity	硬度均匀性
+Hardnessuniformity	硬度均匀性
+Haze	薄雾
+Headwaters	水源
+Height Offset	高度偏移
+Height_Offset	高度偏移
+HeightOffset	高度偏移
+High Quality	高质量
+High_Quality	高质量
+HighQuality	高质量
+Horizontal	水平
+Hue	色相
+If File Exists	文件已存在时
+If_File_Exists	文件已存在时
+IfFileExists	文件已存在时
+Ignore Zero Values	忽略零值
+Ignore_Zero_Values	忽略零值
+IgnoreZeroValues	忽略零值
+Image	图像
+Impact	冲击
+Include Existing Snow	包含已有积雪
+Include_Existing_Snow	包含已有积雪
+IncludeExistingSnow	包含已有积雪
+Influence	影响
+Influenced by Snow	受积雪影响
+Influenced_by_Snow	受积雪影响
+InfluencedbySnow	受积雪影响
+Influenced by Water	受水体影响
+Influenced_by_Water	受水体影响
+InfluencedbyWater	受水体影响
+Information 1	说明 1
+Information_1	说明 1
+Information1	说明 1
+Information 2	说明 2
+Information_2	说明 2
+Information2	说明 2
+Information Color Management	色彩管理说明
+Information_Color_Management	色彩管理说明
+InformationColorManagement	色彩管理说明
+Information Houdini	软件衔接说明
+Information_Houdini	软件衔接说明
+InformationHoudini	软件衔接说明
+Inhibition	抑制
+Inner Radius	内半径
+Inner_Radius	内半径
+InnerRadius	内半径
+Interior Profile	内部剖面
+Interior_Profile	内部剖面
+InteriorProfile	内部剖面
+Interior Profile Power	内部剖面幂次
+Interior_Profile_Power	内部剖面幂次
+InteriorProfilePower	内部剖面幂次
+Inverse	反向
+Invert	反相
+Invert Input	反相输入
+Invert_Input	反相输入
+InvertInput	反相输入
+Invert Mask	反相遮罩
+Invert_Mask	反相遮罩
+InvertMask	反相遮罩
+Invert Output	反相输出
+Invert_Output	反相输出
+InvertOutput	反相输出
+Invert Threshold	反转阈值
+Invert_Threshold	反转阈值
+InvertThreshold	反转阈值
+Irregularity	不规则度
+Is Optional	可选
+Is_Optional	可选
+IsOptional	可选
+Is RGB	彩色数据
+Is_RGB	彩色数据
+IsRGB	彩色数据
+Iterations	迭代次数
+Iterative	迭代
+Jitter	抖动
+Jitter X	抖动 X
+Jitter_X	抖动 X
+JitterX	抖动 X
+Jitter Y	抖动 Y
+Jitter_Y	抖动 Y
+JitterY	抖动 Y
+Jitter Z	抖动 Z
+Jitter_Z	抖动 Z
+JitterZ	抖动 Z
+Keep DC	保留直流分量
+Keep_DC	保留直流分量
+KeepDC	保留直流分量
+Lake Formation	湖泊形成
+Lake_Formation	湖泊形成
+LakeFormation	湖泊形成
+Laminar Flow	层流
+Laminar_Flow	层流
+LaminarFlow	层流
+Land	陆地
+Land Bias	陆地偏移
+Land_Bias	陆地偏移
+LandBias	陆地偏移
+Land Contour Intenstity	陆地等高线强度
+Land_Contour_Intenstity	陆地等高线强度
+LandContourIntenstity	陆地等高线强度
+Land Contours	陆地等高线
+Land_Contours	陆地等高线
+LandContours	陆地等高线
+Land Palette	陆地调色板
+Land_Palette	陆地调色板
+LandPalette	陆地调色板
+Latitude	纬度
+Layer	图层
+Level	级别
+Level of Detail	细节层级
+Level_of_Detail	细节层级
+LevelofDetail	细节层级
+Lightness	明度
+Line Art	线稿
+Line_Art	线稿
+LineArt	线稿
+Line Intensity	线条强度
+Line_Intensity	线条强度
+LineIntensity	线条强度
+Line Thickness	线宽
+Line_Thickness	线宽
+LineThickness	线宽
+Lines	线条
+Local Area	局部范围
+Local_Area	局部范围
+LocalArea	局部范围
+Local Effect	局部效果
+Local_Effect	局部效果
+LocalEffect	局部效果
+Longitudinal Smoothness	纵向平滑
+Longitudinal_Smoothness	纵向平滑
+LongitudinalSmoothness	纵向平滑
+Loop	循环
+Loops	循环次数
+Loose in Mode	松散物输入模式
+Loose_in_Mode	松散物输入模式
+LooseinMode	松散物输入模式
+Map 1	贴图 1
+Map_1	贴图 1
+Map1	贴图 1
+Band 1	频段 1
+Band_1	频段 1
+Band1	频段 1
+Blend Layer 1	混合层 1
+Blend_Layer_1	混合层 1
+BlendLayer1	混合层 1
+Map 2	贴图 2
+Map_2	贴图 2
+Map2	贴图 2
+Band 2	频段 2
+Band_2	频段 2
+Band2	频段 2
+Blend Layer 2	混合层 2
+Blend_Layer_2	混合层 2
+BlendLayer2	混合层 2
+Map 3	贴图 3
+Map_3	贴图 3
+Map3	贴图 3
+Band 3	频段 3
+Band_3	频段 3
+Band3	频段 3
+Blend Layer 3	混合层 3
+Blend_Layer_3	混合层 3
+BlendLayer3	混合层 3
+Map 4	贴图 4
+Map_4	贴图 4
+Map4	贴图 4
+Band 4	频段 4
+Band_4	频段 4
+Band4	频段 4
+Blend Layer 4	混合层 4
+Blend_Layer_4	混合层 4
+BlendLayer4	混合层 4
+Map 5	贴图 5
+Map_5	贴图 5
+Map5	贴图 5
+Band 5	频段 5
+Band_5	频段 5
+Band5	频段 5
+Blend Layer 5	混合层 5
+Blend_Layer_5	混合层 5
+BlendLayer5	混合层 5
+Map 6	贴图 6
+Map_6	贴图 6
+Map6	贴图 6
+Band 6	频段 6
+Band_6	频段 6
+Band6	频段 6
+Blend Layer 6	混合层 6
+Blend_Layer_6	混合层 6
+BlendLayer6	混合层 6
+Map 7	贴图 7
+Map_7	贴图 7
+Map7	贴图 7
+Band 7	频段 7
+Band_7	频段 7
+Band7	频段 7
+Blend Layer 7	混合层 7
+Blend_Layer_7	混合层 7
+BlendLayer7	混合层 7
+Map 8	贴图 8
+Map_8	贴图 8
+Map8	贴图 8
+Map 9	贴图 9
+Map_9	贴图 9
+Map9	贴图 9
+Map 10	贴图 10
+Map_10	贴图 10
+Map10	贴图 10
+Macro octaves	宏观倍频
+Macro_octaves	宏观倍频
+Macrooctaves	宏观倍频
+Maintain Fine Details	保留精细结构
+Maintain_Fine_Details	保留精细结构
+MaintainFineDetails	保留精细结构
+Maintain Proportions	保持比例
+Maintain_Proportions	保持比例
+MaintainProportions	保持比例
+Map Style	地图样式
+Map_Style	地图样式
+MapStyle	地图样式
+Mask Bias	遮罩偏移
+Mask_Bias	遮罩偏移
+MaskBias	遮罩偏移
+Mask Cutoff	遮罩截止值
+Mask_Cutoff	遮罩截止值
+MaskCutoff	遮罩截止值
+Mask Expansion	遮罩扩张
+Mask_Expansion	遮罩扩张
+MaskExpansion	遮罩扩张
+Mask Modification	遮罩修改
+Mask_Modification	遮罩修改
+MaskModification	遮罩修改
+Meander Wavelength	曲流波长
+Meander_Wavelength	曲流波长
+MeanderWavelength	曲流波长
+Meandering Iterations	曲流迭代次数
+Meandering_Iterations	曲流迭代次数
+MeanderingIterations	曲流迭代次数
+Mechanism	机制
+Melt	融化
+Melt Remnants	融化残余
+Melt_Remnants	融化残余
+MeltRemnants	融化残余
+Melt Type	融化类型
+Melt_Type	融化类型
+MeltType	融化类型
+Mesh Info	网格信息
+Mesh_Info	网格信息
+MeshInfo	网格信息
+Method	方法
+Metric Morph	度量变形
+Metric_Morph	度量变形
+MetricMorph	度量变形
+Micro Accent	微细强化
+Micro_Accent	微细强化
+MicroAccent	微细强化
+Micro shape	微观形态
+Micro_shape	微观形态
+Microshape	微观形态
+Microdetail Preservation	微细节保留
+Microdetail_Preservation	微细节保留
+MicrodetailPreservation	微细节保留
+Missing Node Data	缺少节点数据
+Missing_Node_Data	缺少节点数据
+MissingNodeData	缺少节点数据
+Missing Node Type	缺少节点类型
+Missing_Node_Type	缺少节点类型
+MissingNodeType	缺少节点类型
+Model scale	模型缩放
+Model_scale	模型缩放
+Modelscale	模型缩放
+Modifications	修改项
+Modulation	调制
+Modulation Direction	调制方向
+Modulation_Direction	调制方向
+ModulationDirection	调制方向
+Moisture	湿度
+Moisture Altitude	湿度海拔
+Moisture_Altitude	湿度海拔
+MoistureAltitude	湿度海拔
+Moisture Balance	湿度平衡
+Moisture_Balance	湿度平衡
+MoistureBalance	湿度平衡
+Mouth	河口
+Multiplier	倍率
+Multiply	正片叠底
+Multiply by Input	与输入相乘
+Multiply_by_Input	与输入相乘
+MultiplybyInput	与输入相乘
+Mutate Seeds	改变种子
+Mutate_Seeds	改变种子
+MutateSeeds	改变种子
+Never Cache	从不缓存
+Never_Cache	从不缓存
+NeverCache	从不缓存
+Node to Target	目标节点
+Node_to_Target	目标节点
+NodetoTarget	目标节点
+Noise Type	噪声类型
+Noise_Type	噪声类型
+NoiseType	噪声类型
+Normalize Input	归一化输入
+Normalize_Input	归一化输入
+NormalizeInput	归一化输入
+Normalized	已归一化
+Normalized Coordinates	归一化坐标
+Normalized_Coordinates	归一化坐标
+NormalizedCoordinates	归一化坐标
+North	北
+Octaves	倍频层数
+Offset	偏移
+Offset X	偏移 X
+Offset_X	偏移 X
+OffsetX	偏移 X
+Offset Y	偏移 Y
+Offset_Y	偏移 Y
+OffsetY	偏移 Y
+Offset Z	偏移 Z
+Offset_Z	偏移 Z
+OffsetZ	偏移 Z
+Offsets	偏移量
+Opacity	不透明度
+Open Editor	打开编辑器
+Open_Editor	打开编辑器
+OpenEditor	打开编辑器
+Open Painter	打开绘制工具
+Open_Painter	打开绘制工具
+OpenPainter	打开绘制工具
+Oriented	定向
+Other Settings	其他设置
+Other_Settings	其他设置
+OtherSettings	其他设置
+Outline Thickness	轮廓线宽
+Outline_Thickness	轮廓线宽
+OutlineThickness	轮廓线宽
+Output Path	输出路径
+Output_Path	输出路径
+OutputPath	输出路径
+Overlap Shapes	形状重叠
+Overlap_Shapes	形状重叠
+OverlapShapes	形状重叠
+Ozone	臭氧
+Palette	调色板
+Passes	处理次数
+Patches	斑块
+Perpendicular	垂直
+Perturb	扰动
+Perturbation	扰动量
+Pitch	俯仰角
+Pixel Size	像素尺寸
+Pixel_Size	像素尺寸
+PixelSize	像素尺寸
+Plateau	高原
+Port to Gather	采集端口
+Port_to_Gather	采集端口
+PorttoGather	采集端口
+Position	位置
+Post Process	后期处理
+Post_Process	后期处理
+PostProcess	后期处理
+Post Processing	后期处理
+Post_Processing	后期处理
+PostProcessing	后期处理
+Posterize	色调分离
+Power	幂次
+Precipitation	降水
+Preference	偏好
+Prepare for Bridge	准备桥接
+Prepare_for_Bridge	准备桥接
+PrepareforBridge	准备桥接
+Preserve Masks	保留遮罩
+Preserve_Masks	保留遮罩
+PreserveMasks	保留遮罩
+Preview Info	预览信息
+Preview_Info	预览信息
+PreviewInfo	预览信息
+Preview Tiling	预览平铺
+Preview_Tiling	预览平铺
+PreviewTiling	预览平铺
+Primed	已就绪
+Processing	处理中
+Production	生产
+Profile Asymmetry	剖面不对称度
+Profile_Asymmetry	剖面不对称度
+ProfileAsymmetry	剖面不对称度
+Profile Downcutting	剖面下切
+Profile_Downcutting	剖面下切
+ProfileDowncutting	剖面下切
+Profile Power	剖面幂次
+Profile_Power	剖面幂次
+ProfilePower	剖面幂次
+Protect Range	保护范围
+Protect_Range	保护范围
+ProtectRange	保护范围
+Purge Cache	清空缓存
+Purge_Cache	清空缓存
+PurgeCache	清空缓存
+Quantization	量化
+Radius	半径
+Randomizations	随机化
+Range	范围
+Ratio	比例
+Real Scale	真实比例
+Real_Scale	真实比例
+RealScale	真实比例
+Reconstruction	重建
+Reflected Light	反射光
+Reflected_Light	反射光
+ReflectedLight	反射光
+Refraction	折射
+Relative Anisotropy	相对各向异性
+Relative_Anisotropy	相对各向异性
+RelativeAnisotropy	相对各向异性
+Relative Density	相对密度
+Relative_Density	相对密度
+RelativeDensity	相对密度
+Relative Feature Scale	相对特征尺度
+Relative_Feature_Scale	相对特征尺度
+RelativeFeatureScale	相对特征尺度
+Relative Path	相对路径
+Relative_Path	相对路径
+RelativePath	相对路径
+Relative Size	相对尺寸
+Relative_Size	相对尺寸
+RelativeSize	相对尺寸
+Relief	地形起伏
+Removal	移除
+Render Still Rocks	渲染静止岩石
+Render_Still_Rocks	渲染静止岩石
+RenderStillRocks	渲染静止岩石
+Render Style	渲染样式
+Render_Style	渲染样式
+RenderStyle	渲染样式
+Render Surface	渲染表面
+Render_Surface	渲染表面
+RenderSurface	渲染表面
+Render Water Surface	渲染水面
+Render_Water_Surface	渲染水面
+RenderWaterSurface	渲染水面
+Repose Angle	休止角
+Repose_Angle	休止角
+ReposeAngle	休止角
+Restitution	恢复系数
+Restrict to Group	限制在组内
+Restrict_to_Group	限制在组内
+RestricttoGroup	限制在组内
+Reverse 2	反转 2
+Reverse_2	反转 2
+Reverse2	反转 2
+RGB Spline	彩色样条
+RGB_Spline	RGB 样条
+RGBSpline	彩色样条
+Ridges	山脊
+Rim	坑缘
+Rim Height	坑缘高度
+Rim_Height	坑缘高度
+RimHeight	坑缘高度
+Rim Offset	坑缘偏移
+Rim_Offset	坑缘偏移
+RimOffset	坑缘偏移
+Rim Width	坑缘宽度
+Rim_Width	坑缘宽度
+RimWidth	坑缘宽度
+Ring Radius	圆环半径
+Ring_Radius	圆环半径
+RingRadius	圆环半径
+Ring Width	圆环宽度
+Ring_Width	圆环宽度
+RingWidth	圆环宽度
+Ripples	涟漪
+River Editor	河流编辑器
+River_Editor	河流编辑器
+RiverEditor	河流编辑器
+River Nodes	河流节点
+River_Nodes	河流节点
+RiverNodes	河流节点
+River Valley Width	河谷宽度
+River_Valley_Width	河谷宽度
+RiverValleyWidth	河谷宽度
+Road Editor	道路编辑器
+Road_Editor	道路编辑器
+RoadEditor	道路编辑器
+Road Influence	道路影响
+Road_Influence	道路影响
+RoadInfluence	道路影响
+Road Nodes	道路节点
+Road_Nodes	道路节点
+RoadNodes	道路节点
+Road Width	道路宽度
+Road_Width	道路宽度
+RoadWidth	道路宽度
+Rock Hardness	岩石硬度
+Rock_Hardness	岩石硬度
+RockHardness	岩石硬度
+Roll	翻滚角
+Rotation	旋转
+Rough Edges	粗糙边缘
+Rough_Edges	粗糙边缘
+RoughEdges	粗糙边缘
+Roughness	粗糙度
+Roundness	圆润度
+Runout	滑移距离
+Sand Amount	沙量
+Sand_Amount	沙量
+SandAmount	沙量
+Sand in Mode	沙粒输入模式
+Sand_in_Mode	沙粒输入模式
+SandinMode	沙粒输入模式
+Saturation	饱和度
+Scale 2	缩放 2
+Scale_2	缩放 2
+Scale2	缩放 2
+Scale Large	大尺度缩放
+Scale_Large	大尺度缩放
+ScaleLarge	大尺度缩放
+Scale Small	小尺度缩放
+Scale_Small	小尺度缩放
+ScaleSmall	小尺度缩放
+Scale X	缩放 X
+Scale_X	缩放 X
+ScaleX	缩放 X
+Scale Y	缩放 Y
+Scale_Y	缩放 Y
+ScaleY	缩放 Y
+Scale Z	缩放 Z
+Scale_Z	缩放 Z
+ScaleZ	缩放 Z
+Scree Expansion	碎石扩散
+Scree_Expansion	碎石扩散
+ScreeExpansion	碎石扩散
+Scree Flows	碎石流
+Scree_Flows	碎石流
+ScreeFlows	碎石流
+Secondary Breakage	二次破裂
+Secondary_Breakage	二次破裂
+SecondaryBreakage	二次破裂
+Sediment Density	泥沙密度
+Sediment_Density	泥沙密度
+SedimentDensity	泥沙密度
+Sediment Removal	泥沙移除
+Sediment_Removal	泥沙移除
+SedimentRemoval	泥沙移除
+Selective Processing	选择性处理
+Selective_Processing	选择性处理
+SelectiveProcessing	选择性处理
+Settle Duration	沉降时间
+Settle_Duration	沉降时间
+SettleDuration	沉降时间
+Settling	沉降
+Shade Bias	明暗偏移
+Shade_Bias	明暗偏移
+ShadeBias	明暗偏移
+Shadows	阴影
+Shallow	浅
+Shaper 1	塑形 1
+Shaper_1	塑形 1
+Shaper1	塑形 1
+Shaper 2	塑形 2
+Shaper_2	塑形 2
+Shaper2	塑形 2
+Shapes separation	形状间距
+Shapes_separation	形状间距
+Shapesseparation	形状间距
+Sharp Buildup	锐利堆积
+Sharp_Buildup	锐利堆积
+SharpBuildup	锐利堆积
+Shatters	破碎块
+Shell Inner Radius	壳层内径
+Shell_Inner_Radius	壳层内径
+ShellInnerRadius	壳层内径
+Shift X	平移 X
+Shift_X	平移 X
+ShiftX	平移 X
+Shift Y	平移 Y
+Shift_Y	平移 Y
+ShiftY	平移 Y
+Shore Height	岸边高度
+Shore_Height	岸边高度
+ShoreHeight	岸边高度
+Shore Size	岸边尺寸
+Shore_Size	岸边尺寸
+ShoreSize	岸边尺寸
+Show Simplified	显示简化结果
+Show_Simplified	显示简化结果
+ShowSimplified	显示简化结果
+Sides	边数
+Simplify Surface	简化表面
+Simplify_Surface	简化表面
+SimplifySurface	简化表面
+Simulate Scree	模拟碎石坡
+Simulate_Scree	模拟碎石坡
+SimulateScree	模拟碎石坡
+Simulate Snow	模拟积雪
+Simulate_Snow	模拟积雪
+SimulateSnow	模拟积雪
+Size Bias	尺寸偏移
+Size_Bias	尺寸偏移
+SizeBias	尺寸偏移
+Size Distribution	尺寸分布
+Size_Distribution	尺寸分布
+SizeDistribution	尺寸分布
+Skew	倾斜
+Skirt Depth	裙边深度
+Skirt_Depth	裙边深度
+SkirtDepth	裙边深度
+Slip-off angle	滑落角
+Slip-off_angle	滑落角
+Slip-offangle	滑落角
+Slope Compensation	坡度补偿
+Slope_Compensation	坡度补偿
+SlopeCompensation	坡度补偿
+Slope Coverage	坡面覆盖
+Slope_Coverage	坡面覆盖
+SlopeCoverage	坡面覆盖
+Slope Falloff	坡度衰减
+Slope_Falloff	坡度衰减
+SlopeFalloff	坡度衰减
+Slot	插槽
+Small Lakes	小型湖泊
+Small_Lakes	小型湖泊
+SmallLakes	小型湖泊
+Smooth	平滑
+Smooth Edges	平滑边缘
+Smooth_Edges	平滑边缘
+SmoothEdges	平滑边缘
+Smoothness	平滑度
+Snow and Debris	积雪与碎屑
+Snow_and_Debris	积雪与碎屑
+SnowandDebris	积雪与碎屑
+Snow Line	雪线
+Snow_Line	雪线
+Snowline	雪线
+Snowfall	降雪量
+Soft Shadows	柔和阴影
+Soft_Shadows	柔和阴影
+SoftShadows	柔和阴影
+Soften	柔化
+Softness	柔度
+Soil	土壤
+Solid Color	纯色
+Solid_Color	纯色
+SolidColor	纯色
+Source	来源
+Space	空间
+Spacing	间距
+Speed	速度
+Split to Tiles	拆分为分块
+Split_to_Tiles	拆分为分块
+SplittoTiles	拆分为分块
+Spread	扩散
+Squareness	方正度
+Stacks	堆叠
+Star Points	星角数
+Star_Points	星角数
+StarPoints	星角数
+Steepness	陡峭度
+Stillwater	静水
+Strata details	岩层细节
+Strata_details	岩层细节
+Stratadetails	岩层细节
+Strict Ranges	严格范围
+Strict_Ranges	严格范围
+StrictRanges	严格范围
+Stroke Data	笔画数据
+Stroke_Data	笔画数据
+StrokeData	笔画数据
+Strong	强
+Structual Warp	结构扭曲
+Structual_Warp	结构扭曲
+StructualWarp	结构扭曲
+Sub Intensity	次级强度
+Sub_Intensity	次级强度
+SubIntensity	次级强度
+Subdivision	细分
+Substructure	次级结构
+Substructure Density	次级结构密度
+Substructure_Density	次级结构密度
+SubstructureDensity	次级结构密度
+Substructure Depth	次级结构深度
+Substructure_Depth	次级结构深度
+SubstructureDepth	次级结构深度
+Sun Azimuth	太阳方位角
+Sun_Azimuth	太阳方位角
+SunAzimuth	太阳方位角
+Sun Color	太阳颜色
+Sun_Color	太阳颜色
+SunColor	太阳颜色
+Sun Elevation	太阳高度角
+Sun_Elevation	太阳高度角
+SunElevation	太阳高度角
+Sun Intensity	太阳强度
+Sun_Intensity	太阳强度
+SunIntensity	太阳强度
+Surrounding	周围
+Swap	交换
+Swatch	色样
+Switch Route	切换路由
+Switch_Route	切换路由
+SwitchRoute	切换路由
+Switches	开关
+Symmetric	对称
+Talus	岩屑堆
+Taper Amount	渐缩量
+Taper_Amount	渐缩量
+TaperAmount	渐缩量
+Taper Snowfall	渐减降雪
+Taper_Snowfall	渐减降雪
+TaperSnowfall	渐减降雪
+Target Threshold	目标阈值
+Target_Threshold	目标阈值
+TargetThreshold	目标阈值
+Texture Falloff	纹理衰减
+Texture_Falloff	纹理衰减
+TextureFalloff	纹理衰减
+Texture Preset	纹理预设
+Texture_Preset	纹理预设
+TexturePreset	纹理预设
+Texture Scale U	纹理缩放 U
+Texture_Scale_U	纹理缩放 U
+TextureScaleU	纹理缩放 U
+Texture Scale V	纹理缩放 V
+Texture_Scale_V	纹理缩放 V
+TextureScaleV	纹理缩放 V
+Texture Source	纹理来源
+Texture_Source	纹理来源
+TextureSource	纹理来源
+Thickness	厚度
+Thickness uniformity	厚度均匀度
+Thickness_uniformity	厚度均匀度
+Thicknessuniformity	厚度均匀度
+Threshold Feather	阈值羽化
+Threshold_Feather	阈值羽化
+ThresholdFeather	阈值羽化
+Tile Info	分块信息
+Tile_Info	分块信息
+TileInfo	分块信息
+Tiles	分块
+Tiles Per Axis	每轴分块数
+Tiles_Per_Axis	每轴分块数
+TilesPerAxis	每轴分块数
+Tilt	倾斜
+Tilt Amount	倾斜量
+Tilt_Amount	倾斜量
+TiltAmount	倾斜量
+Tilt Seed	倾斜种子
+Tilt_Seed	倾斜种子
+TiltSeed	倾斜种子
+Tolerance	容差
+Topology	拓扑
+Topology Warning	拓扑警告
+Topology_Warning	拓扑警告
+TopologyWarning	拓扑警告
+Transition Shape	过渡形状
+Transition_Shape	过渡形状
+TransitionShape	过渡形状
+Transition Width	过渡宽度
+Transition_Width	过渡宽度
+TransitionWidth	过渡宽度
+Transport Distance	搬运距离
+Transport_Distance	搬运距离
+TransportDistance	搬运距离
+Tree Height	树高
+Tree_Height	树高
+TreeHeight	树高
+Tree Seed	树木种子
+Tree_Seed	树木种子
+TreeSeed	树木种子
+Trim	修剪
+Turbulence Large	大尺度湍流
+Turbulence_Large	大尺度湍流
+TurbulenceLarge	大尺度湍流
+Turbulence Small	小尺度湍流
+Turbulence_Small	小尺度湍流
+TurbulenceSmall	小尺度湍流
+Twist	扭转
+Uniform	均匀
+Uniform Downcutting	均匀下切
+Uniform_Downcutting	均匀下切
+UniformDowncutting	均匀下切
+Uniform Variations	均匀变化
+Uniform_Variations	均匀变化
+UniformVariations	均匀变化
+Uniformity	均匀度
+Up Axis	向上轴
+Up_Axis	向上轴
+UpAxis	向上轴
+Use Bevel	使用倒角
+Use_Bevel	使用倒角
+UseBevel	使用倒角
+Use Rim	使用坑缘
+Use_Rim	使用坑缘
+UseRim	使用坑缘
+Use Threshold	使用阈值
+Use_Threshold	使用阈值
+UseThreshold	使用阈值
+UV Mode	纹理坐标模式
+UV_Mode	纹理坐标模式
+UVMode	纹理坐标模式
+UV Origin	纹理坐标原点
+UV_Origin	纹理坐标原点
+UVOrigin	纹理坐标原点
+Valley	山谷
+Valley Rendering Method	山谷渲染方式
+Valley_Rendering_Method	山谷渲染方式
+ValleyRenderingMethod	山谷渲染方式
+Valley Width	山谷宽度
+Valley_Width	山谷宽度
+ValleyWidth	山谷宽度
+Value	数值
+Variable Height	可变高度
+Variable_Height	可变高度
+VariableHeight	可变高度
+Variable Name	变量名
+Variable_Name	变量名
+VariableName	变量名
+Variance	方差
+Variation	变化
+Variation Range	变化范围
+Variation_Range	变化范围
+VariationRange	变化范围
+Variation Size	变化尺寸
+Variation_Size	变化尺寸
+VariationSize	变化尺寸
+Variations	变化
+Variety	多样性
+Vertical	垂直
+Verticality	垂直度
+Vertices	顶点
+Vertices Count	顶点数量
+Vertices_Count	顶点数量
+VerticesCount	顶点数量
+Vertices Per Side	每边顶点数
+Vertices_Per_Side	每边顶点数
+VerticesPerSide	每边顶点数
+View Layer	查看图层
+View_Layer	查看图层
+ViewLayer	查看图层
+Visualization	可视化
+Volume	体积
+Warning	警告
+Warp Amount	扭曲量
+Warp_Amount	扭曲量
+WarpAmount	扭曲量
+Warp by Terrain	按地形扭曲
+Warp_by_Terrain	按地形扭曲
+WarpbyTerrain	按地形扭曲
+Warp Size	扭曲尺寸
+Warp_Size	扭曲尺寸
+WarpSize	扭曲尺寸
+Warp Strength	扭曲强度
+Warp_Strength	扭曲强度
+WarpStrength	扭曲强度
+Warp Style	扭曲样式
+Warp_Style	扭曲样式
+WarpStyle	扭曲样式
+Washed Out	褪色
+Washed_Out	褪色
+WashedOut	褪色
+Water Bias	水体偏移
+Water_Bias	水体偏移
+WaterBias	水体偏移
+Water Contour Intenstity	水体等高线强度
+Water_Contour_Intenstity	水体等高线强度
+WaterContourIntenstity	水体等高线强度
+Water Contours	水体等高线
+Water_Contours	水体等高线
+WaterContours	水体等高线
+Water Floor	水底
+Water_Floor	水底
+WaterFloor	水底
+Water Level	水位
+Water_Level	水位
+WaterLevel	水位
+Water Palette	水体调色板
+Water_Palette	水体调色板
+WaterPalette	水体调色板
+Waveform	波形
+Waves	波浪
+Waves Size	波浪尺寸
+Waves_Size	波浪尺寸
+WavesSize	波浪尺寸
+Waves Strength	波浪强度
+Waves_Strength	波浪强度
+WavesStrength	波浪强度
+White Caps	浪花
+White_Caps	浪花
+WhiteCaps	浪花
+White Caps Size	浪花尺寸
+White_Caps_Size	浪花尺寸
+WhiteCapsSize	浪花尺寸
+Whorls	涡纹
+Width	宽度
+Wind Azimuth	风向角
+Wind_Azimuth	风向角
+WindAzimuth	风向角
+Wind Direction	风向
+Wind_Direction	风向
+WindDirection	风向
+Wind Direction Large	大尺度风向
+Wind_Direction_Large	大尺度风向
+WindDirectionLarge	大尺度风向
+Wind Direction Small	小尺度风向
+Wind_Direction_Small	小尺度风向
+WindDirectionSmall	小尺度风向
+Wind Patch	风区
+Wind_Patch	风区
+WindPatch	风区
+X Offset	横向偏移
+X_Offset	横向偏移
+XOffset	横向偏移
+X Strength	横向强度
+X_Strength	横向强度
+XStrength	横向强度
+Y Offset	纵向偏移
+Y_Offset	纵向偏移
+YOffset	纵向偏移
+Y Strength	纵向强度
+Y_Strength	纵向强度
+YStrength	纵向强度
+Yaw	偏航角
+Year	年份
+Z Offset	垂直偏移
+Z_Offset	垂直偏移
+ZOffset	垂直偏移
+Z Strength	垂直强度
+Z_Strength	垂直强度
+ZStrength	垂直强度
+AboveThreshold	高于阈值
+Above Threshold	高于阈值
+Above_Threshold	高于阈值
+Absolute	绝对
+Accumulation	累积
+Accurate	精确
+AdaptiveTris	自适应三角面
+Adaptive Tris	自适应三角面
+Adaptive_Tris	自适应三角面
+Added	已添加
+Aggressive	强烈
+AllContours	所有等高线
+All Contours	所有等高线
+All_Contours	所有等高线
+Ancient	古老
+Ancient2	古老 2
+Ancient 2	古老 2
+Ancient_2	古老 2
+Angular	棱角
+Arc	圆弧
+Asterisk	星号
+Average	平均
+Avoid	避开
+BandPass	带通
+Band Pass	带通
+Band_Pass	带通
+Basin	盆地
+Bell	钟形
+BelowThreshold	低于阈值
+Below Threshold	低于阈值
+Below_Threshold	低于阈值
+Billowy	波状
+Bitmap	位图
+Black	黑色
+BlackSea	黑海
+Black Sea	黑海
+Black_Sea	黑海
+Blob	斑块
+Both	两者
+BottomLeft	左下
+Bottom Left	左下
+Bottom_Left	左下
+Box	方框
+Broad	宽阔
+Bulky	厚重
+Burn	颜色加深
+Canopy	树冠
+Capsule	胶囊
+Caribbean	加勒比海
+Center	中心
+Circle	圆形
+Clover	三叶草
+Complex	复杂
+Composite	合成
+Cone	圆锥
+Consume	消耗
+Corner	角落
+Cosine	余弦
+Cross	十字
+DebrisColor	碎屑颜色
+Debris Color	碎屑颜色
+Debris_Color	碎屑颜色
+DebrisMask	碎屑遮罩
+Debris Mask	碎屑遮罩
+Debris_Mask	碎屑遮罩
+Dessicated	干涸
+Destructive	破坏性
+Diamond	菱形
+Difference	差值
+Dilation	膨胀
+Dirty	脏污
+Disk	圆盘
+Distance2Inv	距离二反相
+Distance 2Inv	距离二反相
+Distance_2Inv	距离二反相
+DistanceDiff	距离差
+Distance Diff	距离差
+Distance_Diff	距离差
+DistanceInv	距离反相
+Distance Inv	距离反相
+Distance_Inv	距离反相
+DistanceToEdge	到边缘距离
+Distance To Edge	到边缘距离
+Distance_To_Edge	到边缘距离
+Divide	相除
+Divide2	相除 2
+Divide 2	相除 2
+Divide_2	相除 2
+Dodge	颜色减淡
+Dome	穹顶
+Dot	点
+Dots	点阵
+Ellipse	椭圆
+Engraving	雕刻
+Eroded	受侵蚀
+Eroded2	受侵蚀 2
+Eroded 2	受侵蚀 2
+Eroded_2	受侵蚀 2
+Erosion1	水力侵蚀 1
+Erosion 1	水力侵蚀 1
+Erosion_1	水力侵蚀 1
+ErosionStrength	侵蚀强度
+Erosion Strength	侵蚀强度
+Erosion_Strength	侵蚀强度
+Euclidean	欧氏距离
+Euclidian_Chebyshev	欧氏与切比雪夫
+Euclidian Chebyshev	欧氏与切比雪夫
+Euclidian_Manhattan	欧氏与曼哈顿
+Euclidian Manhattan	欧氏与曼哈顿
+Everywhere	全域
+Exclusion	排除
+Explicit	显式
+Exponential	指数
+Exposed	裸露
+FertileCool	肥沃冷色
+Fertile Cool	肥沃冷色
+Fertile_Cool	肥沃冷色
+FertileGreen	肥沃绿色
+Fertile Green	肥沃绿色
+Fertile_Green	肥沃绿色
+FertileMurky	肥沃暗色
+Fertile Murky	肥沃暗色
+Fertile_Murky	肥沃暗色
+FertileRed	肥沃红色
+Fertile Red	肥沃红色
+Fertile_Red	肥沃红色
+Filled	填充
+Fine	精细
+Fixed	固定
+Flat	平坦
+Flooding	泛洪
+Flooding_x4	泛洪 ×4
+Flooding x 4	泛洪 ×4
+Flooding_x_4	泛洪 ×4
+Floodingx2	泛洪 ×2
+Floodingx 2	泛洪 ×2
+Floodingx_2	泛洪 ×2
+FloodplainEmbedding	洪泛平原嵌入
+Floodplain Embedding	洪泛平原嵌入
+Floodplain_Embedding	洪泛平原嵌入
+FlowLines	流线
+Flow Lines	流线
+Flow_Lines	流线
+Flows2	水流 2
+Flows 2	水流 2
+Flows_2	水流 2
+Flows3	水流 3
+Flows 3	水流 3
+Flows_3	水流 3
+Full	完整
+GaeaDefault	默认设置
+Gaea Default	默认设置
+Gaea_Default	默认设置
+Gaussian	高斯
+Generic	通用
+Glow	辉光
+GrainExtract	颗粒提取
+Grain Extract	颗粒提取
+Grain_Extract	颗粒提取
+GrainMerge	颗粒合并
+Grain Merge	颗粒合并
+Grain_Merge	颗粒合并
+Grey	灰色
+Guided	引导
+Half	一半
+Hard	硬
+HardLight	强光
+Hard Light	强光
+Hard_Light	强光
+Harsh	强烈
+Hash	哈希
+Heightfield	高度场
+Hemisphere	半球
+HighPass	高通
+High Pass	高通
+High_Pass	高通
+HighShelf	高频搁架
+High Shelf	高频搁架
+High_Shelf	高频搁架
+Highway	公路
+HillShade	山体阴影
+Hill Shade	山体阴影
+Hill_Shade	山体阴影
+Histogram	直方图
+Hypotenuse	斜边
+Igneous	火成岩
+Included	已包含
+Increment	递增
+Inverted	已反转
+Inward	向内
+Jungle	丛林
+Kilometer	千米
+Large	大
+LargeContours	主等高线
+Large Contours	主等高线
+Large_Contours	主等高线
+Left	左
+Line	线
+Linear	线性
+LowPass	低通
+Low Pass	低通
+Low_Pass	低通
+LowShelf	低频搁架
+Low Shelf	低频搁架
+Low_Shelf	低频搁架
+Manhattan	曼哈顿距离
+Markers1	标记 1
+Markers 1	标记 1
+Markers_1	标记 1
+Markers2	标记 2
+Markers 2	标记 2
+Markers_2	标记 2
+Masks	遮罩
+Max	最大
+Med	中
+Merge	合并
+Meter	米
+Micro	微观
+Min	最小
+MineralsYellow	矿物黄
+Minerals Yellow	矿物黄
+Minerals_Yellow	矿物黄
+Minimal	极简
+Minkowski	闵可夫斯基距离
+Mirror	镜像
+MixerMask	混合遮罩
+Mixer Mask	混合遮罩
+Mixer_Mask	混合遮罩
+Moderate	适中
+ModifierMask	修改器遮罩
+Modifier Mask	修改器遮罩
+Modifier_Mask	修改器遮罩
+Muddy	泥泞
+Murky	浑浊
+Natural	自然
+Natural2	自然 2
+Natural 2	自然 2
+Natural_2	自然 2
+Natural3	自然 3
+Natural 3	自然 3
+Natural_3	自然 3
+None	无
+Notch	陷波
+Null	空
+Oasis	绿洲
+Object	对象
+OceanBlue	海蓝
+Ocean Blue	海蓝
+Ocean_Blue	海蓝
+OceanGreen	海绿
+Ocean Green	海绿
+Ocean_Green	海绿
+Oceanic	海洋
+Old	旧版
+OnePass	单遍
+One Pass	单遍
+One_Pass	单遍
+Outline	轮廓
+Outside	外部
+Outward	向外
+OverLand	陆地上方
+Over Land	陆地上方
+Over_Land	陆地上方
+Overlay	叠加
+OverWater	水面上方
+Over Water	水面上方
+Over_Water	水面上方
+Overwrite	覆盖
+Parabolic	抛物线
+Peak	峰值
+PerlinFBM	柏林分形噪声
+Perlin FBM	柏林分形噪声
+Perlin_FBM	柏林分形噪声
+PerTile	每个分块
+Per Tile	每个分块
+Per_Tile	每个分块
+Phoenix	凤凰
+PinLight	点光
+Pin Light	点光
+Pin_Light	点光
+Pits	凹坑
+Pixels	像素
+Point	点
+Polygon	多边形
+PrecipitationAmount	降水量
+Precipitation Amount	降水量
+Precipitation_Amount	降水量
+Precise	精确
+Previous	上一个
+Pyramid	金字塔
+Quads	四边面
+Quarter	四分之一
+Quick	快速
+Radial	径向
+RadialSteps	径向阶梯
+Radial Steps	径向阶梯
+Radial_Steps	径向阶梯
+Random	随机
+Raw	原始
+Recipes	配方
+Rectangle	矩形
+RedBlueSpectrum	红蓝光谱
+Red Blue Spectrum	红蓝光谱
+Red_Blue_Spectrum	红蓝光谱
+RedChannel	红色通道
+Red Channel	红色通道
+Red_Channel	红色通道
+Reflect	反射
+Relative	相对
+Ridged	脊状
+Right	右
+Ring	圆环
+Ripple	波纹
+RiverEmbedding	河道嵌入
+River Embedding	河道嵌入
+River_Embedding	河道嵌入
+Riversx2	河流 ×2
+Riversx 2	河流 ×2
+Riversx_2	河流 ×2
+Riversx4	河流 ×4
+Riversx 4	河流 ×4
+Riversx_4	河流 ×4
+Rough	粗糙
+Round	圆形
+Rounded	圆润
+Saddle	鞍部
+SatMaps	卫星色图
+Sat Maps	卫星色图
+Sat_Maps	卫星色图
+Sawtooth	锯齿
+SceneLinear	场景线性
+Scene Linear	场景线性
+Scene_Linear	场景线性
+Screen	滤色
+SecondaryFractal	次级分形
+Secondary Fractal	次级分形
+Secondary_Fractal	次级分形
+Seek	查找
+SelfModulation	自调制
+Self Modulation	自调制
+Self_Modulation	自调制
+Sharp	锐利
+Shattered	破碎
+Shell	外壳
+ShoreMask	海岸遮罩
+Shore Mask	海岸遮罩
+Shore_Mask	海岸遮罩
+Sigmoid	S 形曲线
+Simple	简单
+Sine	正弦
+Skirt	裙边
+Small	小
+Smoother	更平滑
+Smootherstep	高阶平滑阶跃
+Smoothstep	平滑阶跃
+SnowDepth	积雪深度
+Snow Depth	积雪深度
+Snow_Depth	积雪深度
+SnowMask	积雪遮罩
+Snow Mask	积雪遮罩
+Snow_Mask	积雪遮罩
+Soft	柔和
+SoftLight	柔光
+Soft Light	柔光
+Soft_Light	柔光
+SoftSoil	松软土壤
+Soft Soil	松软土壤
+Soft_Soil	松软土壤
+SoftSoil2	松软土壤 2
+Soft Soil 2	松软土壤 2
+Soft_Soil_2	松软土壤 2
+Solid	实体
+Spin	旋转
+Spiral	螺旋
+Splat	混合权重
+Square	正方形
+Standard	标准
+Star	星形
+Stratified	分层
+Subtract	相减
+Suitability	适宜度
+Superellipse	超椭圆
+TableTop	平顶
+Table Top	平顶
+Table_Top	平顶
+Terraced	阶梯状
+Thin	薄
+Third	三分之一
+TopLeft	左上
+Top Left	左上
+Top_Left	左上
+TreeDeadZones	无树区
+Tree Dead Zones	无树区
+Tree_Dead_Zones	无树区
+TreeMoisture	树木湿度
+Tree Moisture	树木湿度
+Tree_Moisture	树木湿度
+Triangle	三角形
+TriangleWave	三角波
+Triangle Wave	三角波
+Triangle_Wave	三角波
+Tris	三角面
+TwoPass	双遍
+Two Pass	双遍
+Two_Pass	双遍
+UniformCanopy	均匀树冠
+Uniform Canopy	均匀树冠
+Uniform_Canopy	均匀树冠
+Vague	模糊
+VectorField	矢量场
+Vector Field	矢量场
+Vector_Field	矢量场
+VectorFieldIntegral	矢量场积分
+Vector Field Integral	矢量场积分
+Vector_Field_Integral	矢量场积分
+WaterDepth	水深
+Water Depth	水深
+Water_Depth	水深
+WaterMask	水体遮罩
+Water Mask	水体遮罩
+Water_Mask	水体遮罩
+Wave	波浪
+Wedge	楔形
+Weight	权重
+White	白色
+Whorl	涡旋
+Wide	宽
+Withered	枯萎
+S-Rivers	样条河流
+V3Experimental	第三版（实验）
+Normalize	归一化
+Clamp Output	限制输出
+Clamp_Output	限制输出
+ClampOutput	限制输出
+Grid Intensity	网格强度
+Grid_Intensity	网格强度
+GridIntensity	网格强度
+Land Contour Intensity	陆地等高线强度
+Land_Contour_Intensity	陆地等高线强度
+LandContourIntensity	陆地等高线强度
+Water Contour Intensity	水体等高线强度
+Water_Contour_Intensity	水体等高线强度
+WaterContourIntensity	水体等高线强度
+Uplift Remnants	残余隆起
+Uplift_Remnants	残余隆起
+UpliftRemnants	残余隆起
+Structural Warp	结构扭曲
+Structural_Warp	结构扭曲
+StructuralWarp	结构扭曲
+Don't Resize Textures	保留纹理尺寸
+Don't_Resize_Textures	保留纹理尺寸
+Don'tResizeTextures	保留纹理尺寸
+Blending	混合
+Build Destination	构建位置
+Build_Destination	构建位置
+BuildDestination	构建位置
+Add Output	添加输出
+Add_Output	添加输出
+AddOutput	添加输出
+Tiling	平铺
+Flat Color	纯色
+Flat_Color	纯色
+FlatColor	纯色
+Export As	导出为
+Export_As	导出为
+ExportAs	导出为
+Save as Default	设为默认值
+Save_as_Default	设为默认值
+SaveasDefault	设为默认值
+Always	始终
+Never	从不
+On Demand	按需
+On_Demand	按需
+OnDemand	按需
+Custom Size	自定义尺寸
+Custom_Size	自定义尺寸
+CustomSize	自定义尺寸
+Build Mode	构建模式
+Build_Mode	构建模式
+BuildMode	构建模式
+Open Output Location	打开输出位置
+Open_Output_Location	打开输出位置
+OpenOutputLocation	打开输出位置
+Normal Map	法线贴图
+Normal_Map	法线贴图
+NormalMap	法线贴图
+Heightmap	高度图
+Height Map	高度图
+Height_Map	高度图
+Color Map	颜色贴图
+Color_Map	颜色贴图
+ColorMap	颜色贴图
+Default View	默认视图
+Default_View	默认视图
+DefaultView	默认视图
+Sun Angle	太阳角度
+Sun_Angle	太阳角度
+SunAngle	太阳角度
+File Type	文件类型
+File_Type	文件类型
+FileType	文件类型
+Auto Build	自动构建
+Auto_Build	自动构建
+AutoBuild	自动构建
+Overwrite Existing	覆盖已有文件
+Overwrite_Existing	覆盖已有文件
+OverwriteExisting	覆盖已有文件
+Compression Level	压缩级别
+Compression_Level	压缩级别
+CompressionLevel	压缩级别
+Versioning	版本管理
+Post Build	构建后
+Post_Build	构建后
+PostBuild	构建后
+Post-build	构建后
+Resolution Presets	分辨率预设
+Resolution_Presets	分辨率预设
+ResolutionPresets	分辨率预设
+Bake Resolution	烘焙分辨率
+Bake_Resolution	烘焙分辨率
+BakeResolution	烘焙分辨率
+Node Name	节点名
+Node_Name	节点名
+NodeName	节点名
+Group Name	组名
+Group_Name	组名
+GroupName	组名
+Create Group	创建分组
+Create_Group	创建分组
+CreateGroup	创建分组
+Auto Layout Graph	自动排列节点图
+Auto_Layout_Graph	自动排列节点图
+AutoLayoutGraph	自动排列节点图
+Show Connections	显示连线
+Show_Connections	显示连线
+ShowConnections	显示连线
+Fit Selection	适应所选
+Fit_Selection	适应所选
+FitSelection	适应所选
+Preserve	保留
+Custom Resolution	自定义分辨率
+Custom_Resolution	自定义分辨率
+CustomResolution	自定义分辨率
+Zoom to Fit	缩放至适合
+Zoom_to_Fit	缩放至适合
+ZoomtoFit	缩放至适合
+Mask Input	遮罩输入
+Mask_Input	遮罩输入
+MaskInput	遮罩输入
+Add Port	添加端口
+Add_Port	添加端口
+AddPort	添加端口
+Remove Port	移除端口
+Remove_Port	移除端口
+RemovePort	移除端口
+Update Available	有可用更新
+Update_Available	有可用更新
+UpdateAvailable	有可用更新
+Offline	离线
+Don't show this again	不再提示
+Don't_show_this_again	不再提示
+Don'tshowthisagain	不再提示
+Close without saving	不保存并关闭
+Close_without_saving	不保存并关闭
+Closewithoutsaving	不保存并关闭
+Save As Template	另存为模板
+Save_As_Template	另存为模板
+SaveAsTemplate	另存为模板
+Revert	还原
+Open Log Folder	打开日志目录
+Open_Log_Folder	打开日志目录
+OpenLogFolder	打开日志目录
+Autosaves	自动保存
+Tool Options	工具选项
+Tool_Options	工具选项
+ToolOptions	工具选项
+Library	资源库
+Open Documentation	打开文档
+Open_Documentation	打开文档
+OpenDocumentation	打开文档
+Online Help	在线帮助
+Online_Help	在线帮助
+OnlineHelp	在线帮助
+Node Information	节点信息
+Node_Information	节点信息
+NodeInformation	节点信息
+Keybindings	快捷键绑定
+Search Results	搜索结果
+Search_Results	搜索结果
+SearchResults	搜索结果
+No results	找不到结果
+No_results	找不到结果
+Noresults	找不到结果
+No results found	未找到结果
+No_results_found	未找到结果
+Noresultsfound	未找到结果
+Show Preview	显示预览
+Show_Preview	显示预览
+ShowPreview	显示预览
+Preview Size	预览尺寸
+Preview_Size	预览尺寸
+PreviewSize	预览尺寸
+Main Output	主输出
+Main_Output	主输出
+MainOutput	主输出
+Details Panel	详情面板
+Details_Panel	详情面板
+DetailsPanel	详情面板
+Seed Value	种子值
+Seed_Value	种子值
+SeedValue	种子值
+Refresh Preview	刷新预览
+Refresh_Preview	刷新预览
+RefreshPreview	刷新预览
+Redo All	全部重做
+Redo_All	全部重做
+RedoAll	全部重做
+Rebuild	重新构建
+Rebuild All	全部重新构建
+Rebuild_All	全部重新构建
+RebuildAll	全部重新构建
+Mark for Baking	标记烘焙
+Mark_for_Baking	标记烘焙
+MarkforBaking	标记烘焙
+Nodes List	节点列表
+Nodes_List	节点列表
+NodesList	节点列表
+Warning:	警告
+NE	东北
+NW	西北
+SE	东南
+SW	西南
+YUp	Y 轴向上
+Y Up	Y 轴向上
+Y_Up	Y 轴向上
+ZUp	Z 轴向上
+Z Up	Z 轴向上
+Z_Up	Z 轴向上
+minus2	减 2
+minus 2	减 2
+minus_2	减 2
+minus4	减 4
+minus 4	减 4
+minus_4	减 4
+plus2	加 2
+plus 2	加 2
+plus_2	加 2
+plus4	加 4
+plus 4	加 4
+plus_4	加 4
+zero	零
+V1	第一版
+V2	第二版
+V_3_Experimental	第三版（实验）
+V 3 Experimental	第三版（实验）
+PBR	PBR 材质
+Mesh	网格体
+Menu	菜单
